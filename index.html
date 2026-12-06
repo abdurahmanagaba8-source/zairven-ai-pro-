@@ -175,6 +175,7 @@ main{min-width:0}
 .lesson div{padding:0 0 14px}
 .lesson p{margin:0 0 10px;font-size:14px;line-height:1.7;color:#d6d1bf}
 .srow-past{opacity:.5}
+.ev-btn{margin-top:8px;background:transparent;border:1px solid var(--line2);color:var(--gold2);border-radius:8px;padding:6px 10px;font-size:11px;letter-spacing:.5px}.ev-out{margin:0 0 12px;padding:12px;border-radius:12px;border:1px solid var(--line2);background:rgba(255,255,255,.03);font-size:14px;line-height:1.6;color:#d6d1bf}.ev-out b{color:var(--gold2)}
 .ni-ev{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-top:1px solid rgba(255,255,255,.08)}.ni-ev:first-child{border-top:0}.ni-ev .n{flex:1;font-size:14px;color:#f2eee2}.ni-ev .m{font-size:12px;color:#9b9788;margin-top:2px}.ni-k{font-size:10px;letter-spacing:1px;padding:3px 7px;border-radius:6px;border:1px solid var(--line2);color:var(--gold2);white-space:nowrap}
 .ni-head{display:flex;align-items:center;gap:12px;margin:16px 0 10px}
 .ni-bias{font:600 13px Inter,sans-serif;letter-spacing:1.6px;padding:7px 12px;border-radius:999px;border:1px solid var(--line2)}
@@ -611,6 +612,12 @@ Object.assign(T.sw,{niNoCal:"Kalenda ya habari haipatikani sasa, kwa hiyo mwelek
 Object.assign(T.fr,{niNoCal:"Le calendrier des actualités est indisponible pour le moment, aucun biais ne peut être donné. Réessayez plus tard."});
 Object.assign(T.pt,{niNoCal:"O calendário de notícias não está disponível agora, por isso não é possível dar um viés. Tente mais tarde."});
 Object.assign(T.es,{niNoCal:"El calendario de noticias no está disponible ahora, así que no se puede dar un sesgo. Inténtalo más tarde."});
+Object.assign(T.en,{"niAsk": "Ask AI: buy or sell?", "niPickPair": "Choose a pair that includes {cur} in the News bias box above, then tap again.", "niIfAbove": "If the result is better than forecast", "niIfBelow": "If the result is worse than forecast", "niEvNote": "Before the release this is a scenario guide, not a certainty. Many traders wait for the first candles after the news."});
+Object.assign(T.ar,{"niAsk": "اسأل الذكاء الاصطناعي: شراء أم بيع؟", "niPickPair": "اختر زوجاً يحتوي على {cur} في مربع اتجاه الأخبار أعلاه ثم اضغط مرة أخرى.", "niIfAbove": "إذا كانت النتيجة أفضل من التوقع", "niIfBelow": "إذا كانت النتيجة أسوأ من التوقع", "niEvNote": "قبل صدور الخبر هذا دليل سيناريوهات وليس يقيناً. ينتظر كثير من المتداولين الشموع الأولى بعد الخبر."});
+Object.assign(T.sw,{"niAsk": "Uliza AI: nunua au uze?", "niPickPair": "Chagua jozi yenye {cur} kwenye kisanduku cha mwelekeo wa habari hapo juu, kisha bonyeza tena.", "niIfAbove": "Matokeo yakiwa bora kuliko makadirio", "niIfBelow": "Matokeo yakiwa mabaya kuliko makadirio", "niEvNote": "Kabla ya tangazo huu ni mwongozo wa hali zinazowezekana, si uhakika. Wafanyabiashara wengi husubiri mishumaa ya kwanza baada ya habari."});
+Object.assign(T.fr,{"niAsk": "Demander à l'IA : acheter ou vendre ?", "niPickPair": "Choisissez une paire contenant {cur} dans la zone de biais ci-dessus, puis appuyez à nouveau.", "niIfAbove": "Si le résultat est meilleur que prévu", "niIfBelow": "Si le résultat est moins bon que prévu", "niEvNote": "Avant la publication, c'est un guide de scénarios, pas une certitude. Beaucoup de traders attendent les premières bougies après l'annonce."});
+Object.assign(T.pt,{"niAsk": "Perguntar à IA: comprar ou vender?", "niPickPair": "Escolha um par que inclua {cur} na caixa de viés acima e toque novamente.", "niIfAbove": "Se o resultado for melhor que a previsão", "niIfBelow": "Se o resultado for pior que a previsão", "niEvNote": "Antes da divulgação, isto é um guia de cenários, não uma certeza. Muitos traders esperam as primeiras velas após a notícia."});
+Object.assign(T.es,{"niAsk": "Preguntar a la IA: ¿comprar o vender?", "niPickPair": "Elige un par que incluya {cur} en el cuadro de sesgo de arriba y toca de nuevo.", "niIfAbove": "Si el resultado es mejor que la previsión", "niIfBelow": "Si el resultado es peor que la previsión", "niEvNote": "Antes de la publicación es una guía de escenarios, no una certeza. Muchos traders esperan las primeras velas tras la noticia."});
 const tr=k=>(T[lang]&&T[lang][k])||T.en[k]||"";
 
 /* home screen icon (so the site installs like an app on iPhone) */
@@ -1027,10 +1034,44 @@ function renderNews(){
   c.append(n,m);
   const t1=document.createElement("span");t1.className="tag";t1.textContent=e.cur;
   const t2=document.createElement("span");t2.className="tag"+(e.impact==="High"?" loss":"");t2.textContent=e.impact==="High"?tr("nHigh"):tr("nMed");
-  row.append(c,t1,t2);box.appendChild(row);
+  const eb=document.createElement("button");eb.className="ev-btn";eb.textContent=tr("niAsk");c.appendChild(eb);
+  const eo=document.createElement("div");eo.className="ev-out";eo.hidden=true;
+  eb.addEventListener("click",()=>askEvent(e,eb,eo));
+  row.append(c,t1,t2);box.appendChild(row);box.appendChild(eo);
  });
 }
 $("#newsHigh").addEventListener("change",renderNews);
+/* bias for one news event (on the day of the news) */
+const NP={EURUSD:["EUR","USD"],GBPUSD:["GBP","USD"],USDJPY:["USD","JPY"],USDCAD:["USD","CAD"],USDCHF:["USD","CHF"],AUDUSD:["AUD","USD"],NZDUSD:["NZD","USD"],EURGBP:["EUR","GBP"],EURJPY:["EUR","JPY"],GBPJPY:["GBP","JPY"],XAUUSD:["USD"],XAGUSD:["USD"],BTCUSD:["USD"]};
+async function askEvent(e,btn,out){
+ const pair=$("#niPair").value,code=codeInput.value.trim();
+ out.hidden=false;out.textContent="";
+ const say=t=>{out.textContent=t};
+ if(!(NP[pair]||[]).includes(e.cur)){say(tr("niPickPair").replace("{cur}",e.cur));return}
+ if(codeRequired&&!code){say(tr("codeNeeded"));return}
+ btn.disabled=true;say(tr("niLoading"));
+ try{
+  const ac=new AbortController(),to=setTimeout(()=>ac.abort(),50000);
+  const r=await fetch(API+"/newsiq",{method:"POST",signal:ac.signal,headers:{"Content-Type":"application/json"},body:JSON.stringify({pair:pair,lang:lang,code:code,event:{title:e.title,cur:e.cur,t:e.t}})});clearTimeout(to);
+  let j=null;try{j=await r.json()}catch(x){}
+  if(!r.ok||!j||!j.ok||!j.news){
+   const EC={NO_CODE:"codeNeeded",INVALID_CODE:"codeInvalid",EXPIRED:"codeExpired",REVOKED:"codeRevoked",LIMIT:"limitReached",BUSY:"busy",NO_CALENDAR:"niNoCal",BAD_EVENT_PAIR:"niPickPair"};
+   say(tr((j&&EC[j.errorCode])||"errGeneric").replace("{cur}",e.cur));return;
+  }
+  const n=j.news;out.textContent="";
+  const add=(txt,bold)=>{const p=document.createElement("div");if(bold){const b=document.createElement("b");b.textContent=bold+": ";p.appendChild(b)}p.appendChild(document.createTextNode(txt));p.style.marginTop="6px";out.appendChild(p)};
+  const head=document.createElement("div");head.className="ni-head";head.style.margin="0 0 6px";
+  const bs=document.createElement("span");bs.className="ni-bias "+(n.bias==="BUY"?"buy":n.bias==="SELL"?"sell":"neu");bs.textContent=tr(n.bias==="BUY"?"niBuy":n.bias==="SELL"?"niSell":"niNeutral");
+  const pc=document.createElement("span");pc.className="muted";pc.textContent=n.pair+" · "+tr("niConf")+" "+n.confidence+"%";head.append(bs,pc);out.appendChild(head);
+  add(n.reason);
+  if(n.if_above)add(n.if_above,tr("niIfAbove"));
+  if(n.if_below)add(n.if_below,tr("niIfBelow"));
+  if(n.watch)add(n.watch,tr("niWatch"));
+  const nt=document.createElement("div");nt.className="muted";nt.style.cssText="margin-top:8px;font-size:12px";nt.textContent=tr("niEvNote");out.appendChild(nt);
+ }catch(x){say(x&&x.name==="AbortError"?tr("busy"):tr("errNet"))}
+ finally{btn.disabled=false}
+}
+
 /* NewsIQ: news bias for one pair */
 async function runNewsIQ(){
  const btn=$("#niBtn"),msg=$("#niMsg"),pair=$("#niPair").value,code=codeInput.value.trim();
