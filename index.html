@@ -1052,11 +1052,11 @@ async function askEvent(e,btn,out){
  btn.disabled=true;say(tr("niLoading"));
  try{
   const ac=new AbortController(),to=setTimeout(()=>ac.abort(),50000);
-  const r=await fetch(API+"/newsiq",{method:"POST",signal:ac.signal,headers:{"Content-Type":"application/json"},body:JSON.stringify({pair:pair,lang:lang,code:code,event:{title:e.title,cur:e.cur,t:e.t}})});clearTimeout(to);
+  const r=await fetch(API+"/newsiq",{method:"POST",signal:ac.signal,headers:Object.assign({"Content-Type":"application/json"},adminKey?{"x-admin-key":adminKey}:{}),body:JSON.stringify({pair:pair,lang:lang,code:code,event:{title:e.title,cur:e.cur,t:e.t}})});clearTimeout(to);
   let j=null;try{j=await r.json()}catch(x){}
   if(!r.ok||!j||!j.ok||!j.news){
    const EC={NO_CODE:"codeNeeded",INVALID_CODE:"codeInvalid",EXPIRED:"codeExpired",REVOKED:"codeRevoked",LIMIT:"limitReached",BUSY:"busy",NO_CALENDAR:"niNoCal",BAD_EVENT_PAIR:"niPickPair"};
-   say(tr((j&&EC[j.errorCode])||"errGeneric").replace("{cur}",e.cur));return;
+   say(tr((j&&EC[j.errorCode])||"errGeneric").replace("{cur}",e.cur)+(adminKey&&j&&j.detail?" ("+j.providerStatus+": "+j.detail+")":""));return;
   }
   const n=j.news;out.textContent="";
   const add=(txt,bold)=>{const p=document.createElement("div");if(bold){const b=document.createElement("b");b.textContent=bold+": ";p.appendChild(b)}p.appendChild(document.createTextNode(txt));p.style.marginTop="6px";out.appendChild(p)};
@@ -1079,11 +1079,11 @@ async function runNewsIQ(){
  btn.disabled=true;$("#niOut").hidden=true;msg.textContent=tr("niLoading");
  try{
   const ac=new AbortController(),to=setTimeout(()=>ac.abort(),50000);
-  const r=await fetch(API+"/newsiq",{method:"POST",signal:ac.signal,headers:{"Content-Type":"application/json"},body:JSON.stringify({pair:pair,lang:lang,code:code})});clearTimeout(to);
+  const r=await fetch(API+"/newsiq",{method:"POST",signal:ac.signal,headers:Object.assign({"Content-Type":"application/json"},adminKey?{"x-admin-key":adminKey}:{}),body:JSON.stringify({pair:pair,lang:lang,code:code})});clearTimeout(to);
   let j=null;try{j=await r.json()}catch(e){}
   if(!r.ok||!j||!j.ok||!j.news){
    const EC={NO_CODE:"codeNeeded",INVALID_CODE:"codeInvalid",EXPIRED:"codeExpired",REVOKED:"codeRevoked",LIMIT:"limitReached",BUSY:"busy",NO_CALENDAR:"niNoCal"};
-   msg.textContent=tr((j&&EC[j.errorCode])||"errGeneric");return;
+   msg.textContent=tr((j&&EC[j.errorCode])||"errGeneric")+(adminKey&&j&&j.detail?" ("+j.providerStatus+": "+j.detail+")":"");return;
   }
   const n=j.news,b=$("#niBias");
   b.textContent=tr(n.bias==="BUY"?"niBuy":n.bias==="SELL"?"niSell":"niNeutral");
