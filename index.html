@@ -605,6 +605,12 @@ Object.assign(T.sw,{"niTitle": "Mwelekeo wa habari kwa jozi", "niDesc": "Chagua 
 Object.assign(T.fr,{"niTitle": "Biais d'actualité par paire", "niDesc": "Choisissez une paire. L'IA lit les événements économiques prévus cette semaine pour ses devises et donne un biais à court terme, un niveau de confiance et les raisons.", "niPair": "Paire", "niBtn": "Obtenir le biais", "niLoading": "Lecture des actualités…", "niBuy": "Biais ACHAT", "niSell": "Biais VENTE", "niNeutral": "NEUTRE : attendre", "niConf": "Confiance", "niWhy": "Pourquoi", "niWatch": "À surveiller", "niSoon": "Actualité à fort impact dans moins de 2 h :", "niNote": "Il s'agit d'un biais fondé sur des événements prévus et des prévisions, pas d'un signal de trading ni d'un conseil financier. Il ne voit pas le graphique. Les résultats des événements ne sont pas connus d'avance. Ne risquez jamais de l'argent que vous ne pouvez pas perdre.", "niUpcoming": "Prochains événements"});
 Object.assign(T.pt,{"niTitle": "Viés de notícias por par", "niDesc": "Escolha um par. A IA lê os eventos económicos agendados desta semana para as suas moedas e dá um viés de curto prazo, um nível de confiança e os motivos.", "niPair": "Par", "niBtn": "Obter viés", "niLoading": "A ler as notícias…", "niBuy": "Viés de COMPRA", "niSell": "Viés de VENDA", "niNeutral": "NEUTRO: aguarde", "niConf": "Confiança", "niWhy": "Porquê", "niWatch": "Atenção", "niSoon": "Notícia de alto impacto em menos de 2 h:", "niNote": "Este é um viés de notícias baseado em eventos agendados e previsões, não um sinal de trading nem aconselhamento financeiro. Não vê o gráfico. Os resultados dos eventos não são conhecidos antecipadamente. Nunca arrisque dinheiro que não pode perder.", "niUpcoming": "Próximos eventos"});
 Object.assign(T.es,{"niTitle": "Sesgo de noticias por par", "niDesc": "Elige un par. La IA lee los eventos económicos programados de esta semana para sus divisas y da un sesgo a corto plazo, un nivel de confianza y los motivos.", "niPair": "Par", "niBtn": "Obtener sesgo", "niLoading": "Leyendo las noticias…", "niBuy": "Sesgo de COMPRA", "niSell": "Sesgo de VENTA", "niNeutral": "NEUTRAL: espera", "niConf": "Confianza", "niWhy": "Por qué", "niWatch": "Vigila", "niSoon": "Noticia de alto impacto en menos de 2 h:", "niNote": "Es un sesgo de noticias basado en eventos programados y previsiones, no una señal de trading ni asesoramiento financiero. No ve el gráfico. Los resultados de los eventos no se conocen de antemano. Nunca arriesgues dinero que no puedas perder.", "niUpcoming": "Próximos eventos"});
+Object.assign(T.en,{niNoCal:"The news calendar is not available right now, so no bias can be given. Please try again later."});
+Object.assign(T.ar,{niNoCal:"تقويم الأخبار غير متاح حالياً، لذا لا يمكن إعطاء اتجاه. حاول لاحقاً."});
+Object.assign(T.sw,{niNoCal:"Kalenda ya habari haipatikani sasa, kwa hiyo mwelekeo hauwezi kutolewa. Jaribu tena baadaye."});
+Object.assign(T.fr,{niNoCal:"Le calendrier des actualités est indisponible pour le moment, aucun biais ne peut être donné. Réessayez plus tard."});
+Object.assign(T.pt,{niNoCal:"O calendário de notícias não está disponível agora, por isso não é possível dar um viés. Tente mais tarde."});
+Object.assign(T.es,{niNoCal:"El calendario de noticias no está disponible ahora, así que no se puede dar un sesgo. Inténtalo más tarde."});
 const tr=k=>(T[lang]&&T[lang][k])||T.en[k]||"";
 
 /* home screen icon (so the site installs like an app on iPhone) */
@@ -1031,10 +1037,11 @@ async function runNewsIQ(){
  if(codeRequired&&!code){msg.textContent=tr("codeNeeded");return}
  btn.disabled=true;$("#niOut").hidden=true;msg.textContent=tr("niLoading");
  try{
-  const r=await fetch(API+"/newsiq",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({pair:pair,lang:lang,code:code})});
+  const ac=new AbortController(),to=setTimeout(()=>ac.abort(),50000);
+  const r=await fetch(API+"/newsiq",{method:"POST",signal:ac.signal,headers:{"Content-Type":"application/json"},body:JSON.stringify({pair:pair,lang:lang,code:code})});clearTimeout(to);
   let j=null;try{j=await r.json()}catch(e){}
   if(!r.ok||!j||!j.ok||!j.news){
-   const EC={NO_CODE:"codeNeeded",INVALID_CODE:"codeInvalid",EXPIRED:"codeExpired",REVOKED:"codeRevoked",LIMIT:"limitReached",BUSY:"busy"};
+   const EC={NO_CODE:"codeNeeded",INVALID_CODE:"codeInvalid",EXPIRED:"codeExpired",REVOKED:"codeRevoked",LIMIT:"limitReached",BUSY:"busy",NO_CALENDAR:"niNoCal"};
    msg.textContent=tr((j&&EC[j.errorCode])||"errGeneric");return;
   }
   const n=j.news,b=$("#niBias");
@@ -1053,7 +1060,7 @@ async function runNewsIQ(){
   if(n.eventSoon&&n.eventSoon.length){so.hidden=false;so.textContent=tr("niSoon")+" "+n.eventSoon.map(e=>e.cur+" "+e.title+" ("+dt(e.t,{hour:"2-digit",minute:"2-digit"})+")").join(", ")}else so.hidden=true;
   $("#niOut").hidden=false;
   msg.textContent=typeof j.left==="number"?j.left+" "+tr("leftToday"):"";
- }catch(e){msg.textContent=tr("errNet")}
+ }catch(e){msg.textContent=e&&e.name==="AbortError"?tr("busy"):tr("errNet")}
  finally{btn.disabled=false}
 }
 $("#niBtn").addEventListener("click",runNewsIQ);
