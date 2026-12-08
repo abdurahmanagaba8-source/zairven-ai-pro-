@@ -175,6 +175,14 @@ main{min-width:0}
 .lesson div{padding:0 0 14px}
 .lesson p{margin:0 0 10px;font-size:14px;line-height:1.7;color:#d6d1bf}
 .srow-past{opacity:.5}
+.mk-live{font-size:10px;letter-spacing:1.5px;color:var(--gold2);border:1px solid var(--line2);border-radius:99px;padding:4px 8px}
+.mk-pills{display:flex;gap:8px;margin:12px 0 0}.mk-pills button{background:transparent;border:1px solid var(--line2);color:#9b9788;border-radius:8px;padding:7px 12px;font-size:12px}.mk-pills button.on{color:var(--gold2);border-color:var(--gold2)}
+.mk-chart{margin-top:14px;border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:10px;background:#0c0c0b}.mk-ch-head{display:flex;justify-content:space-between;font-size:13px;margin-bottom:6px}.mk-chart svg{width:100%;height:auto;display:block}.mk-chart .muted{font-size:12px;margin-top:6px}
+.mk-card{border:1px solid rgba(212,175,55,.25);border-radius:14px;padding:12px;margin-top:12px;background:rgba(255,255,255,.03);cursor:pointer}.mk-card.sel{border-color:var(--gold2)}
+.mk-top{display:flex;justify-content:space-between;align-items:center;gap:8px}.mk-nm{font-weight:600;font-size:15px}.mk-grp{font-size:10px;letter-spacing:1px;color:#9b9788;margin-left:6px}
+.mk-st{font-size:10px;letter-spacing:1.2px;padding:4px 8px;border-radius:99px;border:1px solid;white-space:nowrap}.mk-st.in{color:#2fd08b;border-color:#2fd08b}.mk-st.wait{color:#d4af37;border-color:#d4af37}.mk-st.idle{color:#9b9788;border-color:#4a483e}
+.mk-lv{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:10px 0 4px}.mk-lv div{min-width:0;background:rgba(255,255,255,.04);border-radius:8px;padding:6px 4px;font-size:10px;color:#9b9788}.mk-lv b{display:block;color:#f2eee2;font-size:11px;margin-top:2px;white-space:nowrap}
+.mk-rec{font-size:12px;color:#d6d1bf;margin-top:8px;line-height:1.6}.mk-rec i{font-style:normal;color:#9b9788}.mk-rec .g{color:#2fd08b}.mk-rec .r{color:#ef6f76}
 .ev-btn{margin-top:8px;background:transparent;border:1px solid var(--line2);color:var(--gold2);border-radius:8px;padding:6px 10px;font-size:11px;letter-spacing:.5px}.ev-out{margin:0 0 12px;padding:12px;border-radius:12px;border:1px solid var(--line2);background:rgba(255,255,255,.03);font-size:14px;line-height:1.6;color:#d6d1bf}.ev-out b{color:var(--gold2)}
 .ni-ev{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-top:1px solid rgba(255,255,255,.08)}.ni-ev:first-child{border-top:0}.ni-ev .n{flex:1;font-size:14px;color:#f2eee2}.ni-ev .m{font-size:12px;color:#9b9788;margin-top:2px}.ni-k{font-size:10px;letter-spacing:1px;padding:3px 7px;border-radius:6px;border:1px solid var(--line2);color:var(--gold2);white-space:nowrap}
 .ni-head{display:flex;align-items:center;gap:12px;margin:16px 0 10px}
@@ -291,7 +299,7 @@ main{min-width:0}
  .searchbox{margin-bottom:16px}
  .side{position:fixed;left:0;right:0;bottom:0;top:auto;height:auto;flex-direction:row;justify-content:space-between;gap:0;padding:6px 4px max(6px,env(safe-area-inset-bottom));border-radius:16px 16px 0 0;z-index:70;background:rgba(10,10,15,.92)}
  .side button{flex:1;width:auto;height:54px;min-width:0;gap:3px}
- .side .lb{font-size:9px}
+ .side .lb{font-size:8.5px;letter-spacing:-.2px}
  .side .push{margin-top:0}
  .side button.active::before{inset-inline-start:12px;inset-inline-end:12px;top:auto;bottom:0;width:auto;height:3px}
  .r2,.r3{grid-template-columns:minmax(0,1fr)}
@@ -359,6 +367,7 @@ main{min-width:0}
   <button data-go="systems" data-t="systems"><svg class="i" viewBox="0 0 24 24"><path d="M12 2l9 5-9 5-9-5z"/><path d="M3 12l9 5 9-5"/><path d="M3 17l9 5 9-5"/></svg><span class="lb" data-i18n="systems"></span></button>
   <button data-go="academy" data-t="academy"><svg class="i" viewBox="0 0 24 24"><path d="M2 8l10-5 10 5-10 5z"/><path d="M6 10.5V16c0 1.5 3 3 6 3s6-1.5 6-3v-5.5"/></svg><span class="lb" data-i18n="academy"></span></button>
   <button data-go="newsiq" data-t="newsiq"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h10M7 13h10M7 17h6"/></svg><span class="lb" data-i18n="newsiq"></span></button>
+  <button data-go="maker" data-t="maker"><svg class="i" viewBox="0 0 24 24"><path d="M6 7v10M6 4v3M6 17v3M12 5v9M12 2v3M12 14v4M18 9v8M18 6v3M18 17v3"/><rect x="4" y="9" width="4" height="6"/><rect x="10" y="7" width="4" height="5"/><rect x="16" y="11" width="4" height="5"/></svg><span class="lb" data-i18n="maker"></span></button>
   <button class="push" data-go="settings" data-t="settings"><svg class="i" viewBox="0 0 24 24"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg><span class="lb" data-i18n="settings"></span></button>
  </aside>
 
@@ -538,6 +547,16 @@ main{min-width:0}
   </div></section>
 
   <!-- SETTINGS -->
+  <section class="page" data-page="maker"><div class="narrow">
+   <div class="card"><div class="panel-title"><h2>Strategy Maker</h2><span class="mk-live" id="mkLive">PAPER</span></div>
+    <p class="muted">Ten rule-based strategies run on their own, on live candles. Each one sets its entry, stop loss and TP1, TP2 and TP3, then is tracked trade by trade. Paper trades only, no real money.</p>
+    <div class="mk-pills" id="mkSym"><button data-v="BTC" class="on">Bitcoin</button><button data-v="XAU">Gold (PAXG)</button></div>
+    <div class="mk-pills" id="mkTf"><button data-v="M15" class="on">M15</button><button data-v="H1">H1</button></div>
+    <div class="mk-chart"><div class="mk-ch-head"><b id="mkTitle"></b><span class="muted" id="mkPrice"></span></div><svg id="mkChart" viewBox="0 0 360 300"></svg><div class="muted" id="mkCap"></div></div>
+    <div class="muted" id="mkMsg" style="margin:8px 0"></div>
+    <div id="mkList"></div>
+    <div class="notice">A win means TP1 was reached before the stop. If one candle touches both the stop and a target, it counts as a stop. History test = the same rules run on recent candles; Live = trades since the Maker started. Small numbers prove nothing: wait for 30 or more filled trades. Gold prices come from the PAXG gold token, which follows gold closely but is not the exact MT5 XAUUSD price. Not financial advice.</div>
+   </div></div></section>
   <section class="page" data-page="settings"><div class="narrow">
    <div class="page-head"><div><h2 data-i18n="settings"></h2></div></div>
    <div class="card"><div class="panel-title"><h2 data-i18n="languageSettings"></h2></div><p class="muted" data-i18n="pickLangDesc"></p><div class="lang-grid" id="settingsLang"></div></div>
@@ -592,7 +611,7 @@ pt:{home:"Início",markets:"Mercados",chart:"Gráfico IA",signals:"Sinais",syste
 es:{home:"Inicio",markets:"Mercados",chart:"Gráfico IA",signals:"Señales",systems:"Bots",academy:"Academia",newsiq:"Noticias",settings:"Ajustes",open:"Abrir",collections:"Colecciones",myWatchlist:"Mi Lista de Seguimiento",liveSignals:"Señales en Vivo",heroTitle:"Inteligencia para un",heroAccent:"mercado global.",heroDesc:"Un entorno unificado de tecnología financiera para inteligencia de mercado, análisis de gráficos con IA, bots de trading y ejecución disciplinada.",pill1:"INTELIGENCIA DE MERCADO GLOBAL",pill2:"ANÁLISIS ASISTIDO POR IA",pill3:"VISTA PREVIA EN DESARROLLO",marketTitle:"Resumen del Mercado Global",marketDesc:"Instrumentos de lanzamiento · en espera de datos autorizados",marketTag:"MERCADOS DE LANZAMIENTO",awaitData:"En espera de datos autorizados",chartTitle:"Analizador de Gráficos IA",chartDesc:"Sube una captura del gráfico para un análisis estructurado con la estrategia de ZAIRVÉN. Los resultados son educativos y no son asesoramiento financiero.",marketGroup:"Grupo de mercado",instrument:"Instrumento",timeframe:"Temporalidad",uploadTitle:"Subir Imagen del Gráfico",uploadDesc:"PNG, JPG o WebP · Elige una captura de pantalla",analyse:"Analizar Gráfico",analysisNotice:"Sube un gráfico y pulsa Analizar.",signalTitle:"Señales de Trading",signalNotice:"Las señales las publican los analistas de ZAIRVÉN con fines educativos. Se cuentan todos los resultados, ganancias y pérdidas. Los porcentajes solo aparecen tras 30 señales cerradas.",pending:"Pendiente",awaiting:"En espera de datos verificados",systemTitle:"Bots de Trading ZAIRVÉN",systemDesc:"Tres niveles de bots · todos los mercados de lanzamiento compatibles",beginner:"PRINCIPIANTE",professional:"PROFESIONAL",advanced:"AVANZADO",novaDesc:"Bot de trading automático con configuración guiada, informes claros y controles esenciales de riesgo.",apexDesc:"Bot automático que escanea varios mercados, con ajustes avanzados y gestión estructurada de operaciones.",sovereignDesc:"Sistema multibot con análisis avanzado, ejecución automática y gestión de riesgo de cartera.",platformTitle:"Resumen de la Plataforma",platformDesc:"Las cifras verificadas aparecen solo tras la conexión y las pruebas",todaySignals:"Señales de Hoy",activeBots:"Bots Activos",winRate:"Tasa de Acierto (30D)",averageRR:"R:R Promedio",awaitSignal:"En espera del motor de señales",awaitBots:"En espera de conexión de bots",noResults:"Sin resultados verificados",awaitHistory:"En espera de historial verificado",historyTitle:"Historial de Señales",direction:"Dirección",entry:"Entrada",stopLoss:"Stop Loss",takeProfit:"Take Profit",result:"Resultado",emptyHistory:"Aún no hay historial verificado.",academyTitle:"Academia ZAIRVÉN",academyDesc:"Aprendizaje estructurado desde lo básico hasta conocimiento avanzado, riesgo y psicología del trading.",development:"EN DESARROLLO",newsTitle:"Noticias de Mercado NewsIQ",newsDesc:"Los principales eventos económicos de la semana de un calendario público gratuito, en tu hora local.",dataDisclaimer:"Los precios son solo informativos. Las criptomonedas son en vivo; el forex y los metales son tasas de referencia diarias. Opera siempre desde el gráfico de tu bróker.",footerRisk:"El trading implica riesgo. Nada aquí es asesoramiento financiero.",signin:"Iniciar sesión",signup:"Crear cuenta",languageSettings:"Idioma",authWelcome:"Bienvenido de nuevo",authSigninDesc:"Inicia sesión para acceder a tu espacio ZAIRVÉN.",authSignupDesc:"Crea tu perfil de cliente para empezar.",fullName:"Nombre completo",email:"Correo electrónico",password:"Contraseña",authFoot:"Interfaz de demostración. El inicio de sesión seguro y la creación de cuentas se activarán al conectar el servicio de autenticación. Este formulario no envía ni guarda tu contraseña.",previewOnly:"Solo vista previa: la autenticación no está conectada. No se envió ni guardó nada. No escribas una contraseña real.",login:"Entrar / Registrarse",close:"Cerrar",yourName:"Tu nombre completo",passwordHint:"Al menos 8 caracteres",selected:"Seleccionado",skip:"Omitir",pickLang:"Elige tu idioma",pickLangDesc:"Puedes cambiarlo en cualquier momento desde el encabezado.",searchPh:"Buscar mercados, bots y páginas…",searchPage:"Página",searchMarket:"Mercado",searchBot:"Bot de trading",noMatch:"Sin resultados",uae:"Emiratos Árabes Unidos",rewardsTitle:"Recompensas de Lealtad",rewardsDesc:"Cuanto más tiempo apoyes a ZAIRVÉN, más alta será tu insignia. Cada insignia incluye acceso gratis.",classicName:"CLASSIC",classicRule:"4 semanas de apoyo",classicReward:"1 semana gratis",vipName:"VIP",vipRule:"3 meses de apoyo",vipReward:"1 mes gratis",locked:"BLOQUEADO",rewardsNote:"Las recompensas se desbloquean al iniciar sesión. El progreso se cuenta cuando se conecten cuentas y pagos.",analysing:"Analizando gráfico…",setupQuality:"Confianza (evidencia)",logTitle:"Registro de prueba",logNote:"Se guarda solo en este navegador. Marca Ganada o Perdida solo si la orden límite se ejecutó. Si el precio nunca llegó a la entrada, marca No ejecutada. Pocas operaciones no prueban nada.",win:"Ganada",loss:"Perdida",openT:"Abierta",clearLog:"Borrar registro",logEmpty:"Aún no hay análisis registrados.",errNet:"No se pudo conectar con el servidor. Inténtalo de nuevo.",errGeneric:"El análisis falló. Inténtalo de nuevo.",errImage:"Primero elige una imagen PNG, JPG o WebP.",codeLabel:"Código de acceso",codePh:"ZV-XXXX-XXXX",codeNeeded:"Introduce primero tu código de acceso.",codeInvalid:"Este código de acceso no es válido.",codeExpired:"Este código de acceso ha caducado.",codeRevoked:"Este código de acceso ha sido desactivado.",limitReached:"Límite diario alcanzado. Inténtalo mañana.",busy:"El servicio de IA está ocupado ahora. Inténtalo de nuevo en un minuto.",leftToday:"análisis restantes hoy",getAccess:"¿Sin código? Contacta con ZAIRVÉN para suscribirte.",contactBtn:"Contáctanos",terms:"Términos y riesgo",termsTitle:"Términos y aviso de riesgo",termsP1:"ZAIRVÉN AI PRO está en fase beta. El análisis de gráficos es educativo y no es asesoramiento financiero.",termsP2:"El trading conlleva un alto riesgo de pérdida. Ningún resultado está garantizado, y los resultados pasados o de prueba no predicen el futuro.",termsP3:"La IA puede leer mal un gráfico o equivocarse. Comprueba cada nivel tú mismo y arriesga solo dinero que puedas perder.",termsP4:"Tu código de acceso es personal. No lo compartas; los códigos compartidos o abusados pueden desactivarse.",mLoading:"Cargando…",mUnavail:"No disponible",mLive:"En vivo",mRef:"Referencia diaria",mAsOf:"a las",sNone:"Aún no hay señales publicadas.",sResolved:"Cerradas",sRate:"Tasa de acierto",sNeed:"Necesita 30 señales cerradas",wlTitle:"Únete a la lista de espera",wlDesc:"Los bots están en desarrollo. Deja tu correo para ser el primero en saber cuándo se abre este bot. Usamos tu correo solo para eso.",wlBtn:"Unirme",wlOk:"Estás en la lista. Gracias.",wlBad:"Introduce un correo válido.",wlErr:"No se pudo guardar. Inténtalo de nuevo.",nNone:"No hay eventos importantes esta semana.",nHigh:"Alto impacto",nMed:"Impacto medio",nNote:"Las horas se muestran en tu hora local. Las noticias importantes pueden mover los mercados rápido; muchos traders evitan abrir operaciones justo antes de eventos de alto impacto.",nErr:"No se pudo cargar el calendario. Inténtalo más tarde.",nHighOnly:"Solo alto impacto",aNote:"Solo educación, no es asesoramiento financiero.",aSoon:"Las lecciones llegan pronto.",mUpdated:"Actualizado",botNote:"Los bots comenzarán solo en modo de simulación (demo). No se promete ningún resultado y tú mantienes el control de tu cuenta y tu riesgo."}
 };
 const LANGS=[["en","English"],["ar","العربية"],["sw","Kiswahili"],["fr","Français"],["pt","Português"],["es","Español"]];
-const PAGES=["home","markets","chart-ai","signals","systems","academy","newsiq","settings"];
+const PAGES=["home","markets","chart-ai","signals","systems","academy","newsiq","maker","settings"];
 const ROUTES=PAGES.concat(["terms","admin"]);
 /* put your WhatsApp or Telegram link here, for example https://wa.me/2567XXXXXXXX (leave empty to hide the button) */
 const CONTACT_URL="";
@@ -1235,6 +1254,332 @@ function renderLessons(){
 }
 fetch("academy/lessons.json?"+Math.floor(Date.now()/600000)).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{lessonsData=Array.isArray(j)?j:(j&&j.lessons)||[];lessonsState="ok";renderLessons()}).catch(()=>{lessonsData=[];lessonsState="ok";renderLessons()});
 renderLessons();
+
+Object.assign(T.en,{maker:"Maker"});
+Object.assign(T.ar,{maker:"المُنشئ"});
+Object.assign(T.sw,{maker:"Mtengenezaji"});
+Object.assign(T.fr,{maker:"Maker"});
+Object.assign(T.pt,{maker:"Maker"});
+Object.assign(T.es,{maker:"Maker"});
+/* ===== ZV ENGINE: 10 rule-based strategies + paper-trade lifecycle (same code in Worker and page) ===== */
+const ZV_STRATS = [
+  { id: "sweep", name: "Sweep and Retest", grp: "SMC" },
+  { id: "turtle", name: "Turtle Soup", grp: "SMC" },
+  { id: "ob", name: "Order Block Retest", grp: "SMC" },
+  { id: "fvg", name: "Fair Value Gap Fill", grp: "SMC" },
+  { id: "pd", name: "Premium and Discount", grp: "SMC" },
+  { id: "breaker", name: "Breaker Block", grp: "SMC" },
+  { id: "sd", name: "Supply and Demand", grp: "Zones" },
+  { id: "trend", name: "Trend Pullback", grp: "Classic" },
+  { id: "brk", name: "Breakout and Retest", grp: "Classic" },
+  { id: "range", name: "Range Fade", grp: "Classic" }
+];
+const ZV_WARM = 60;        /* candles needed before a strategy may fire */
+const ZV_PEND_MAX = 16;    /* a limit order waits at most 16 candles */
+const ZV_OPEN_MAX = 96;    /* an open trade is closed as timeout after 96 candles */
+
+/* candles are {t,o,h,l,c}, oldest first, closed candles only. Strategies are written for the BUY side;
+   the SELL side runs on a mirrored copy of the chart (prices multiplied by -1) and is mapped back. */
+function zvMirror(cs) { return cs.map(c => ({ t: c.t, o: -c.o, h: -c.l, l: -c.h, c: -c.c })); }
+
+function zvCtx(cs) {
+  const n = cs.length, atr = new Array(n).fill(0), ema = new Array(n).fill(0), ph = new Array(n).fill(false), pl = new Array(n).fill(false);
+  let run = 0;
+  for (let i = 0; i < n; i++) {
+    const p = i ? cs[i - 1].c : cs[i].o;
+    const tr = Math.max(cs[i].h - cs[i].l, Math.abs(cs[i].h - p), Math.abs(cs[i].l - p));
+    if (i < 14) { run += tr; atr[i] = run / (i + 1); } else atr[i] = (atr[i - 1] * 13 + tr) / 14;
+  }
+  const k = 2 / 51;
+  for (let i = 0; i < n; i++) ema[i] = i ? cs[i].c * k + ema[i - 1] * (1 - k) : cs[i].c;
+  for (let j = 3; j < n - 3; j++) {
+    let hi = true, lo = true;
+    for (let d = 1; d <= 3; d++) {
+      if (cs[j].h <= cs[j - d].h || cs[j].h < cs[j + d].h) hi = false;
+      if (cs[j].l >= cs[j - d].l || cs[j].l > cs[j + d].l) lo = false;
+    }
+    ph[j] = hi; pl[j] = lo;
+  }
+  return { cs, atr, ema, ph, pl };
+}
+
+/* most recent confirmed pivot at index j with minAge <= i-j <= maxAge; type "h" or "l" */
+function zvPivot(x, i, type, minAge, maxAge) {
+  const arr = type === "h" ? x.ph : x.pl;
+  for (let j = i - minAge; j >= Math.max(3, i - maxAge); j--) if (arr[j]) return j;
+  return -1;
+}
+
+function zvFinish(x, i, entry, stop) {
+  const a = x.atr[i], c = x.cs[i].c;
+  if (!(a > 0) || !(entry < c) || !(stop < entry)) return null;
+  const risk = entry - stop;
+  if (!(risk > 0.25 * a && risk < 4 * a)) return null;
+  return { entry, stop, risk };
+}
+
+/* ---- the ten strategies (BUY side) ---- */
+const ZV_RULES = {
+  /* 1. liquidity sweep of a swing low, then a close above the leg high (CHoCH), then limit at the zone */
+  sweep(x, i) {
+    const cs = x.cs;
+    for (let s = i - 1; s >= i - 14 && s > ZV_WARM - 20; s--) {
+      const j = zvPivot(x, s, "l", 3, 40);
+      if (j < 0) continue;
+      const PL = cs[j].l;
+      if (!(cs[s].l < PL && cs[s].c > PL)) continue;
+      let H = -Infinity; for (let m = j; m <= s; m++) H = Math.max(H, cs[m].h);
+      let k = -1; for (let m = s + 1; m <= i; m++) if (cs[m].c > H) { k = m; break; }
+      if (k < 0 || i - k > 12) continue;
+      let ob = s; for (let m = k - 1; m >= s; m--) if (cs[m].c < cs[m].o) { ob = m; break; }
+      const entry = (cs[ob].h + cs[ob].l) / 2;
+      let low = Infinity; for (let m = s; m <= k; m++) low = Math.min(low, cs[m].l);
+      for (let m = k + 1; m <= i; m++) if (cs[m].l <= entry) return null;
+      return zvFinish(x, i, entry, low - 0.1 * x.atr[i]);
+    }
+    return null;
+  },
+  /* 2. turtle soup: obvious low is broken, candle closes back above it */
+  turtle(x, i) {
+    const cs = x.cs, j = zvPivot(x, i, "l", 6, 50);
+    if (j < 0) return null;
+    const PL = cs[j].l;
+    if (!(cs[i].l < PL && cs[i].c > PL)) return null;
+    for (let m = j + 1; m < i; m++) if (cs[m].l < PL) return null;
+    return zvFinish(x, i, PL, cs[i].l - 0.1 * x.atr[i]);
+  },
+  /* 3. order block: break of structure up, then back to the last down candle before the move */
+  ob(x, i) {
+    const cs = x.cs;
+    const j = zvPivot(x, i, "h", 3, 45);
+    if (j < 0) return null;
+    const PH = cs[j].h;
+    let k = -1; for (let m = j + 1; m <= i; m++) if (cs[m].c > PH) { k = m; break; }
+    if (k < 0 || i - k > 25 || (cs[k].c - cs[k].o) < 0.8 * x.atr[k]) return null;
+    let ob = -1; for (let m = k - 1; m >= Math.max(j, k - 10); m--) if (cs[m].c < cs[m].o) { ob = m; break; }
+    if (ob < 0) return null;
+    const entry = (cs[ob].h + cs[ob].l) / 2;
+    for (let m = k + 1; m <= i; m++) if (cs[m].l <= entry) return null;
+    return zvFinish(x, i, entry, cs[ob].l - 0.1 * x.atr[i]);
+  },
+  /* 4. fair value gap: fast up candle leaves a gap, buy when price comes back into it */
+  fvg(x, i) {
+    const cs = x.cs;
+    for (let j = i - 2; j >= Math.max(1, i - 30); j--) {
+      const bottom = cs[j - 1].h, top = cs[j + 1].l;
+      if (!(top > bottom) || !(cs[j].c - cs[j].o > 1.2 * x.atr[j])) continue;
+      const entry = (top + bottom) / 2;
+      let touched = false; for (let m = j + 2; m <= i; m++) if (cs[m].l <= entry) { touched = true; break; }
+      if (touched) continue;
+      return zvFinish(x, i, entry, cs[j - 1].l - 0.1 * x.atr[i]);
+    }
+    return null;
+  },
+  /* 5. premium and discount: order block entries only in the cheap half of the 80 candle range */
+  pd(x, i) {
+    const r = ZV_RULES.ob(x, i);
+    if (!r) return null;
+    let hi = -Infinity, lo = Infinity;
+    for (let m = Math.max(0, i - 79); m <= i; m++) { hi = Math.max(hi, x.cs[m].h); lo = Math.min(lo, x.cs[m].l); }
+    return r.entry < (hi + lo) / 2 ? r : null;
+  },
+  /* 6. breaker: a down-candle order block that failed (price closed above it), now retested from above */
+  breaker(x, i) {
+    const cs = x.cs;
+    for (let k = i - 8; k >= Math.max(1, i - 60); k--) {
+      if (!(cs[k].c > cs[k].o)) continue;
+      let drop = false; for (let m = k + 1; m <= k + 3 && m <= i; m++) if (cs[m].l < cs[k].l - 1.2 * x.atr[k]) drop = true;
+      if (!drop) continue;
+      let f = -1; for (let m = k + 4; m <= i; m++) if (cs[m].c > cs[k].h) { f = m; break; }
+      if (f < 0 || i - f > 25) continue;
+      const entry = cs[k].h;
+      for (let m = f + 1; m <= i; m++) if (cs[m].l <= entry) return null;
+      return zvFinish(x, i, entry, cs[k].l - 0.1 * x.atr[i]);
+    }
+    return null;
+  },
+  /* 7. demand zone: small base candles, then a strong move up; buy when a fresh zone is revisited */
+  sd(x, i) {
+    const cs = x.cs;
+    for (let t = i - 1; t >= Math.max(4, i - 40); t--) {
+      if (!(cs[t].c - cs[t].o > 1.5 * x.atr[t])) continue;
+      let b = t - 1, top = -Infinity, bot = Infinity, cnt = 0;
+      while (b >= 1 && cnt < 3 && Math.abs(cs[b].c - cs[b].o) < 0.6 * x.atr[b]) { top = Math.max(top, cs[b].h); bot = Math.min(bot, cs[b].l); b--; cnt++; }
+      if (!cnt) continue;
+      let fresh = true; for (let m = t + 1; m <= i; m++) if (cs[m].l <= top) { fresh = false; break; }
+      if (!fresh) continue;
+      return zvFinish(x, i, top, bot - 0.1 * x.atr[i]);
+    }
+    return null;
+  },
+  /* 8. trend pullback: rising 50 average, buy limit at the average */
+  trend(x, i) {
+    if (i < 12) return null;
+    const e = x.ema[i], a = x.atr[i];
+    if (!(e - x.ema[i - 10] > 0.3 * a) || !(x.cs[i].c > e + 0.5 * a)) return null;
+    return zvFinish(x, i, e, e - 1.0 * a);
+  },
+  /* 9. breakout and retest: close above a swing high, buy limit back at that level */
+  brk(x, i) {
+    const cs = x.cs, j = zvPivot(x, i, "h", 8, 50);
+    if (j < 0) return null;
+    const PH = cs[j].h;
+    let b = -1; for (let m = j + 1; m <= i; m++) if (cs[m].c > PH) { b = m; break; }
+    if (b < 0 || i - b > 15 || !(cs[i].c > PH + 0.3 * x.atr[i])) return null;
+    for (let m = b + 1; m <= i; m++) if (cs[m].l <= PH || cs[m].c < PH) return null;
+    return zvFinish(x, i, PH, PH - 0.9 * x.atr[i]);
+  },
+  /* 10. range fade: flat market, buy limit near the bottom of the range */
+  range(x, i) {
+    if (i < 41) return null;
+    const cs = x.cs, a = x.atr[i];
+    let hi = -Infinity, lo = Infinity;
+    for (let m = i - 39; m <= i; m++) { hi = Math.max(hi, cs[m].h); lo = Math.min(lo, cs[m].l); }
+    const w = hi - lo;
+    if (!(w < 4.5 * a) || !(Math.abs(x.ema[i] - x.ema[i - 20]) < a)) return null;
+    return zvFinish(x, i, lo + 0.15 * w, lo - 0.3 * a);
+  }
+};
+
+/* run one strategy on both sides; returns {dir,entry,stop,tp1,tp2,tp3} or null */
+function zvDetect(id, x, xm, i) {
+  if (i < ZV_WARM) return null;
+  const f = ZV_RULES[id];
+  const b = f(x, i), s = f(xm, i);
+  const cands = [];
+  if (b) cands.push({ dir: "BUY", entry: b.entry, stop: b.stop });
+  if (s) cands.push({ dir: "SELL", entry: -s.entry, stop: -s.stop });
+  if (!cands.length) return null;
+  const c = x.cs[i].c;
+  cands.sort((p, q) => Math.abs(c - p.entry) - Math.abs(c - q.entry));
+  const r = cands[0], sg = r.dir === "BUY" ? 1 : -1, risk = Math.abs(r.entry - r.stop);
+  return { dir: r.dir, entry: r.entry, stop: r.stop, tp1: r.entry + sg * risk, tp2: r.entry + sg * 2 * risk, tp3: r.entry + sg * 3 * risk };
+}
+
+/* ---- paper trade lifecycle ---- */
+function zvNewState() { return { p: null, o: null, s: { w: 0, l: 0, nf: 0, to: 0, t2: 0, t3: 0 }, log: [], t: 0 }; }
+
+function zvClose(st, kind, res, c) {
+  const tr = st.o || st.p;
+  if (kind === "nf") st.s.nf++;
+  else if (kind === "to") st.s.to++;
+  else { if (res >= 1) st.s.w++; else st.s.l++; if (res >= 2) st.s.t2++; if (res >= 3) st.s.t3++; }
+  st.log.push({ d: tr.dir, e: tr.entry, sl: tr.stop, k: kind === "fill" ? (res >= 1 ? "TP" + res : "SL") : kind, t: tr.born, x: c.t });
+  if (st.log.length > 12) st.log.shift();
+  st.o = null; st.p = null;
+}
+
+/* process every closed candle newer than st.t; returns number of candles processed */
+function zvStep(st, id, x, xm) {
+  const cs = x.cs; let n = 0;
+  for (let i = 0; i < cs.length; i++) {
+    const c = cs[i];
+    if (c.t <= st.t) continue;
+    n++;
+    const buy = (st.o || st.p) ? (st.o || st.p).dir === "BUY" : true;
+    if (st.o) {
+      const o = st.o; o.age++;
+      const stopHit = buy ? c.l <= o.stop : c.h >= o.stop;
+      if (stopHit) zvClose(st, "fill", o.best, c);
+      else {
+        const hit = v => buy ? c.h >= v : c.l <= v;
+        if (o.best < 1 && hit(o.tp1)) o.best = 1;
+        if (o.best < 2 && hit(o.tp2)) o.best = 2;
+        if (o.best < 3 && hit(o.tp3)) o.best = 3;
+        if (o.best >= 3) zvClose(st, "fill", 3, c);
+        else if (o.age >= ZV_OPEN_MAX) zvClose(st, "to", o.best, c);
+      }
+    } else if (st.p) {
+      const p = st.p; p.age++;
+      const stopHit = buy ? c.l <= p.stop : c.h >= p.stop;
+      const fill = buy ? c.l <= p.entry : c.h >= p.entry;
+      if (stopHit) zvClose(st, "nf", 0, c);
+      else if (fill) { st.o = Object.assign({}, p, { age: 0, best: 0, f: c.t }); st.p = null; }
+      else if (p.age >= ZV_PEND_MAX) zvClose(st, "nf", 0, c);
+    }
+    if (!st.o && !st.p) {
+      const sp = zvDetect(id, x, xm, i);
+      if (sp) st.p = Object.assign(sp, { born: c.t, age: 0 });
+    }
+    st.t = c.t;
+  }
+  return n;
+}
+/* ===== END ZV ENGINE ===== */
+
+/* ===== Strategy Maker page ===== */
+const MK={sym:"BTC",tf:"M15",sel:0,cand:{},live:null,hist:{},timer:null};
+const mkKey=()=>MK.sym+"|"+MK.tf;
+const mkFmt=v=>v==null?"-":(Math.abs(v)>=1000?v.toLocaleString("en",{maximumFractionDigits:2,minimumFractionDigits:2}):v.toFixed(2));
+function mkRec(s){return s?'<span class="g">'+s.w+' wins</span> · <span class="r">'+s.l+' losses</span> · '+s.nf+' not filled'+(s.w?' · <i>TP2 '+s.t2+' · TP3 '+s.t3+'</i>':''):'-'}
+function mkDraw(cs,tr){
+ const svg=$("#mkChart"),W=360,H=300,L=6,R=58,T=10,B=22,n=Math.min(90,cs.length),v=cs.slice(-n),extra=26,slot=(W-L-R)/(n+extra);
+ let hi=-Infinity,lo=Infinity;v.forEach(c=>{hi=Math.max(hi,c.h);lo=Math.min(lo,c.l)});
+ if(tr){[tr.entry,tr.stop,tr.tp3].forEach(p=>{hi=Math.max(hi,p);lo=Math.min(lo,p)})}
+ const pad=(hi-lo)*.06;hi+=pad;lo-=pad;const y=p=>T+(hi-p)/(hi-lo)*(H-T-B),dec=hi>2000?2:hi>100?2:4;
+ let o="";
+ for(let k=0;k<=5;k++){const p=lo+k*(hi-lo)/5;o+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+y(p)+'" y2="'+y(p)+'" stroke="#1c1b17"/><text x="'+(W-R+4)+'" y="'+(y(p)+3)+'" fill="#7d7a6c" font-size="9">'+p.toFixed(dec)+'</text>'}
+ for(let k=0;k<5;k++){const idx=Math.floor(k*(n-1)/4),x=L+idx*slot+slot/2,d=new Date(v[idx].t*1000);o+='<text x="'+x+'" y="'+(H-7)+'" fill="#7d7a6c" font-size="9" text-anchor="middle">'+String(d.getHours()).padStart(2,"0")+":"+String(d.getMinutes()).padStart(2,"0")+'</text>'}
+ if(tr){const ex=L+(n-4)*slot,ew=W-R-ex,sell=tr.dir==="SELL";
+  o+='<rect x="'+ex+'" y="'+Math.min(y(tr.entry),y(tr.stop))+'" width="'+ew+'" height="'+Math.abs(y(tr.entry)-y(tr.stop))+'" fill="#ef6f76" fill-opacity=".25"/>';
+  o+='<rect x="'+ex+'" y="'+Math.min(y(tr.entry),y(tr.tp3))+'" width="'+ew+'" height="'+Math.abs(y(tr.entry)-y(tr.tp3))+'" fill="#4a8cff" fill-opacity=".2"/>';}
+ v.forEach((c,i)=>{const x=L+i*slot+slot/2,up=c.c>=c.o,col=up?"#2fd08b":"#ef6f76";o+='<line x1="'+x+'" x2="'+x+'" y1="'+y(c.h)+'" y2="'+y(c.l)+'" stroke="'+col+'"/><rect x="'+(x-slot*.34)+'" y="'+y(Math.max(c.o,c.c))+'" width="'+(slot*.68)+'" height="'+Math.max(1.2,Math.abs(y(c.o)-y(c.c)))+'" fill="'+col+'"/>'});
+ const lvl=(p,col,lab,dash)=>'<line x1="'+L+'" x2="'+(W-R)+'" y1="'+y(p)+'" y2="'+y(p)+'" stroke="'+col+'" stroke-width="1.1"'+(dash?' stroke-dasharray="4 3"':'')+'/><rect x="'+(W-R)+'" y="'+(y(p)-7)+'" width="'+(R-2)+'" height="14" fill="'+col+'"/><text x="'+(W-R+3)+'" y="'+(y(p)+3)+'" fill="#0a0a0a" font-size="9" font-weight="700">'+p.toFixed(dec)+'</text>'+(lab?'<text x="'+(L+(n-4)*slot+4)+'" y="'+(y(p)-3)+'" fill="'+col+'" font-size="9">'+lab+'</text>':'');
+ if(tr)o+=lvl(tr.stop,"#ef6f76","STOP",1)+lvl(tr.entry,"#d4af37","ENTRY",1)+lvl(tr.tp1,"#6aa5ff","TP1",1)+lvl(tr.tp2,"#6aa5ff","TP2",1)+lvl(tr.tp3,"#6aa5ff","TP3",1);
+ o+=lvl(v[v.length-1].c,"#9b9788","",0);
+ svg.innerHTML=o;
+}
+function mkRender(){
+ const cs=MK.cand[mkKey()],box=$("#mkList");
+ if(!cs){return}
+ const x=zvCtx(cs),xm=zvCtx(zvMirror(cs));
+ const hk=mkKey()+"|"+cs[cs.length-1].t;
+ if(!MK.hist[hk]){MK.hist={};MK.hist[hk]={};ZV_STRATS.forEach(s=>{const st=zvNewState();zvStep(st,s.id,x,xm);MK.hist[hk][s.id]=st.s})}
+ const H=MK.hist[hk];
+ box.textContent="";
+ let active=null;
+ ZV_STRATS.forEach((s,i)=>{
+  const lv=MK.live&&MK.live.series?MK.live.series[mkKey()+"|"+s.id]:null,tr=lv&&(lv.o||lv.p);
+  const card=document.createElement("div");card.className="mk-card"+(i===MK.sel?" sel":"");
+  const state=lv&&lv.o?["in","IN TRADE"]:lv&&lv.p?["wait","WAITING FOR ENTRY"]:["idle","SCANNING"];
+  const num=(MK.sym==="BTC"?"BTC":"Gold")+" "+MK.tf;
+  card.innerHTML='<div class="mk-top"><div><span class="mk-nm"></span><span class="mk-grp"></span></div><span class="mk-st '+state[0]+'">'+state[1]+'</span></div>';
+  card.querySelector(".mk-nm").textContent=s.name;card.querySelector(".mk-grp").textContent=s.grp;
+  if(tr){const g=document.createElement("div");g.className="mk-lv";g.innerHTML='<div>'+tr.dir+'<b>'+mkFmt(tr.entry)+'</b></div><div>Stop<b>'+mkFmt(tr.stop)+'</b></div><div>TP1<b>'+mkFmt(tr.tp1)+'</b></div><div>TP3<b>'+mkFmt(tr.tp3)+'</b></div>';card.appendChild(g)}
+  const r=document.createElement("div");r.className="mk-rec";
+  r.innerHTML='<i>History test:</i> '+mkRec(H[s.id])+'<br><i>Live:</i> '+(lv?mkRec(lv.s):'starting...');
+  card.appendChild(r);
+  card.addEventListener("click",()=>{MK.sel=i;mkRender()});
+  box.appendChild(card);
+  if(i===MK.sel)active=tr||null;
+ });
+ const s=ZV_STRATS[MK.sel],lv=MK.live&&MK.live.series?MK.live.series[mkKey()+"|"+s.id]:null,tr=lv&&(lv.o||lv.p);
+ mkDraw(cs,tr||null);
+ $("#mkTitle").textContent=(MK.sym==="BTC"?"BTCUSD":"XAUUSD (PAXG)")+" · "+MK.tf;
+ $("#mkPrice").textContent=mkFmt(cs[cs.length-1].c);
+ $("#mkCap").textContent=tr?s.name+": "+tr.dir+" "+(lv.o?"trade is open":"limit order waiting")+". Tap another strategy to see its levels.":s.name+": no active setup right now. Tap a strategy to see its levels.";
+ const since=MK.live&&MK.live.since?new Date(MK.live.since).toLocaleDateString():"";
+ $("#mkLive").textContent=MK.live?"PAPER · LIVE":"PAPER";
+ $("#mkMsg").textContent="History test uses the last "+cs.length+" candles."+(since?" Live trades counted since "+since+".":"");
+}
+async function mkLoad(){
+ const msg=$("#mkMsg");
+ try{
+  const k=mkKey();
+  const [rc,rl]=await Promise.all([fetch(API+"/candles?sym="+MK.sym+"&tf="+MK.tf+"&n=1200"),fetch(API+"/maker")]);
+  const jc=await rc.json().catch(()=>null),jl=await rl.json().catch(()=>null);
+  if(jc&&jc.ok&&jc.candles&&jc.candles.length>100)MK.cand[k]=jc.candles.map(a=>({t:a[0],o:a[1],h:a[2],l:a[3],c:a[4]}));
+  if(jl&&jl.ok)MK.live=jl;
+  if(!MK.cand[k]){msg.textContent="Live candles are not available right now. Try again in a minute.";return}
+  mkRender();
+ }catch(e){msg.textContent="Could not reach the server. Try again."}
+}
+function mkTick(){clearInterval(MK.timer);MK.timer=setInterval(()=>{if(location.hash==="#maker")mkLoad()},60000)}
+$$("#mkSym button").forEach(b=>b.addEventListener("click",()=>{MK.sym=b.dataset.v;$$("#mkSym button").forEach(x=>x.classList.toggle("on",x===b));MK.sel=0;$("#mkMsg").textContent="Loading...";mkLoad()}));
+$$("#mkTf button").forEach(b=>b.addEventListener("click",()=>{MK.tf=b.dataset.v;$$("#mkTf button").forEach(x=>x.classList.toggle("on",x===b));MK.sel=0;$("#mkMsg").textContent="Loading...";mkLoad()}));
+addEventListener("hashchange",()=>{if(location.hash==="#maker")mkLoad()});
+if(location.hash==="#maker")mkLoad();
+mkTick();
 
 window.refreshDynamic=function(){applyPrices();renderSigs();renderNews();renderLessons()};
 fetch(API+"/config").then(r=>r.json()).then(j=>{if(j&&j.requireCode){codeRequired=true;$("#codeRow").hidden=false}}).catch(()=>{});
