@@ -1570,7 +1570,7 @@ async function mkLoad(){
   const jc=await rc.json().catch(()=>null),jl=await rl.json().catch(()=>null);
   if(jc&&jc.ok&&jc.candles&&jc.candles.length>100)MK.cand[k]=jc.candles.map(a=>({t:a[0],o:a[1],h:a[2],l:a[3],c:a[4]}));
   if(jl&&jl.ok)MK.live=jl;
-  if(!MK.cand[k]){msg.textContent="Live candles are not available right now. Try again in a minute.";return}
+  if(!MK.cand[k]){msg.textContent="Live candles are not available right now. Try again in a minute."+(adminKey&&jc&&jc.why?" ("+jc.why+")":"");return}
   mkRender();
  }catch(e){msg.textContent="Could not reach the server. Try again."}
 }
