@@ -176,13 +176,18 @@ main{min-width:0}
 .lesson p{margin:0 0 10px;font-size:14px;line-height:1.7;color:#d6d1bf}
 .srow-past{opacity:.5}
 .mk-live{font-size:10px;letter-spacing:1.5px;color:var(--gold2);border:1px solid var(--line2);border-radius:99px;padding:4px 8px}
-.mk-pills{display:flex;gap:8px;margin:12px 0 0}.mk-pills button{background:transparent;border:1px solid var(--line2);color:#9b9788;border-radius:8px;padding:7px 12px;font-size:12px}.mk-pills button.on{color:var(--gold2);border-color:var(--gold2)}
-.mk-chart{margin-top:14px;border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:10px;background:#0c0c0b}.mk-ch-head{display:flex;justify-content:space-between;font-size:13px;margin-bottom:6px}.mk-chart svg{width:100%;height:auto;display:block}.mk-chart .muted{font-size:12px;margin-top:6px}
+.mk-pills{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}.mk-pills button{background:transparent;border:1px solid var(--line2);color:#9b9788;border-radius:8px;padding:7px 11px;font-size:12px}.mk-pills button.on{color:var(--gold2);border-color:var(--gold2)}
+.mk-chart{margin-top:14px;border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:10px;background:#0c0c0b;direction:ltr}.mk-ch-head{display:flex;justify-content:space-between;font-size:13px;margin-bottom:6px}.mk-chart svg{width:100%;height:auto;display:block}
 .mk-card{border:1px solid rgba(212,175,55,.25);border-radius:14px;padding:12px;margin-top:12px;background:rgba(255,255,255,.03);cursor:pointer}.mk-card.sel{border-color:var(--gold2)}
-.mk-top{display:flex;justify-content:space-between;align-items:center;gap:8px}.mk-nm{font-weight:600;font-size:15px}.mk-grp{font-size:10px;letter-spacing:1px;color:#9b9788;margin-left:6px}
+.mk-top{display:flex;justify-content:space-between;align-items:center;gap:8px}.mk-nm{font-weight:600;font-size:15px}.mk-grp{font-size:10px;letter-spacing:1px;color:#9b9788;margin-inline-start:6px}
 .mk-st{font-size:10px;letter-spacing:1.2px;padding:4px 8px;border-radius:99px;border:1px solid;white-space:nowrap}.mk-st.in{color:#2fd08b;border-color:#2fd08b}.mk-st.wait{color:#d4af37;border-color:#d4af37}.mk-st.idle{color:#9b9788;border-color:#4a483e}
-.mk-lv{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:10px 0 4px}.mk-lv div{min-width:0;background:rgba(255,255,255,.04);border-radius:8px;padding:6px 4px;font-size:10px;color:#9b9788}.mk-lv b{display:block;color:#f2eee2;font-size:11px;margin-top:2px;white-space:nowrap}
-.mk-rec{font-size:12px;color:#d6d1bf;margin-top:8px;line-height:1.6}.mk-rec i{font-style:normal;color:#9b9788}.mk-rec .g{color:#2fd08b}.mk-rec .r{color:#ef6f76}
+.mk-lv{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:10px 0 4px;direction:ltr}.mk-lv div{min-width:0;background:rgba(255,255,255,.04);border-radius:8px;padding:6px 4px;font-size:10px;color:#9b9788}.mk-lv b{display:block;color:#f2eee2;font-size:11px;margin-top:2px;white-space:nowrap}
+.mk-rec{font-size:12px;color:#d6d1bf;margin-top:8px;line-height:1.7}.mk-rec i{font-style:normal;color:#9b9788}.mk-rec .g{color:#2fd08b}.mk-rec .r{color:#ef6f76}
+.mk-why{border:1px solid rgba(212,175,55,.3);border-radius:14px;padding:14px;margin-top:12px;background:linear-gradient(160deg,#1a1812,#0f0f0e)}
+.mk-why h3{margin:0 0 4px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}.mk-why .sn{font-weight:600;font-size:16px;margin-bottom:10px}
+.mk-score{display:flex;align-items:center;gap:10px;margin:8px 0}.mk-score .bar{flex:1;height:8px;border-radius:9px;background:rgba(255,255,255,.1);overflow:hidden}.mk-score .bar i{display:block;height:100%;background:var(--gold2)}
+.mk-ck{display:flex;justify-content:space-between;gap:10px;font-size:13px;line-height:1.5;padding:8px 0;border-top:1px solid rgba(255,255,255,.07)}.mk-ck .p{white-space:nowrap}.mk-ck .p.ok{color:#2fd08b}.mk-ck .p.no{color:#7d7a6c}
+.mk-inv{font-size:12.5px;color:#d6d1bf;line-height:1.6;border-inline-start:2px solid #ef6f76;padding-inline-start:10px;margin-top:10px}.mk-small{font-size:11px;color:#9b9788;margin-top:10px;line-height:1.5}
 .ev-btn{margin-top:8px;background:transparent;border:1px solid var(--line2);color:var(--gold2);border-radius:8px;padding:6px 10px;font-size:11px;letter-spacing:.5px}.ev-out{margin:0 0 12px;padding:12px;border-radius:12px;border:1px solid var(--line2);background:rgba(255,255,255,.03);font-size:14px;line-height:1.6;color:#d6d1bf}.ev-out b{color:var(--gold2)}
 .ni-ev{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-top:1px solid rgba(255,255,255,.08)}.ni-ev:first-child{border-top:0}.ni-ev .n{flex:1;font-size:14px;color:#f2eee2}.ni-ev .m{font-size:12px;color:#9b9788;margin-top:2px}.ni-k{font-size:10px;letter-spacing:1px;padding:3px 7px;border-radius:6px;border:1px solid var(--line2);color:var(--gold2);white-space:nowrap}
 .ni-head{display:flex;align-items:center;gap:12px;margin:16px 0 10px}
@@ -548,14 +553,15 @@ main{min-width:0}
 
   <!-- SETTINGS -->
   <section class="page" data-page="maker"><div class="narrow">
-   <div class="card"><div class="panel-title"><h2>Strategy Maker</h2><span class="mk-live" id="mkLive">PAPER</span></div>
-    <p class="muted">Ten rule-based strategies run on their own, on live candles. Each one sets its entry, stop loss and TP1, TP2 and TP3, then is tracked trade by trade. Paper trades only, no real money.</p>
-    <div class="mk-pills" id="mkSym"><button data-v="BTC" class="on">Bitcoin</button><button data-v="XAU">Gold (PAXG)</button></div>
-    <div class="mk-pills" id="mkTf"><button data-v="M15" class="on">M15</button><button data-v="H1">H1</button></div>
-    <div class="mk-chart"><div class="mk-ch-head"><b id="mkTitle"></b><span class="muted" id="mkPrice"></span></div><svg id="mkChart" viewBox="0 0 360 300"></svg><div class="muted" id="mkCap"></div></div>
+   <div class="card"><div class="panel-title"><h2 data-i18n="mkTitle"></h2><span class="mk-live" id="mkLive">PAPER</span></div>
+    <p class="muted" data-i18n="mkIntro"></p>
+    <div class="mk-pills" id="mkSym"></div>
+    <div class="mk-pills" id="mkTf"></div>
+    <div class="mk-chart"><div class="mk-ch-head"><b id="mkTitle"></b><span class="muted" id="mkPrice"></span></div><svg id="mkChart" viewBox="0 0 360 300"></svg></div>
     <div class="muted" id="mkMsg" style="margin:8px 0"></div>
+    <div id="mkWhy"></div>
     <div id="mkList"></div>
-    <div class="notice">A win means TP1 was reached before the stop. If one candle touches both the stop and a target, it counts as a stop. History test = the same rules run on recent candles; Live = trades since the Maker started. Small numbers prove nothing: wait for 30 or more filled trades. Gold prices come from the PAXG gold token, which follows gold closely but is not the exact MT5 XAUUSD price. Not financial advice.</div>
+    <div class="notice" data-i18n="mkNotice"></div>
    </div></div></section>
   <section class="page" data-page="settings"><div class="narrow">
    <div class="page-head"><div><h2 data-i18n="settings"></h2></div></div>
@@ -1255,19 +1261,18 @@ function renderLessons(){
 fetch("academy/lessons.json?"+Math.floor(Date.now()/600000)).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{lessonsData=Array.isArray(j)?j:(j&&j.lessons)||[];lessonsState="ok";renderLessons()}).catch(()=>{lessonsData=[];lessonsState="ok";renderLessons()});
 renderLessons();
 
-Object.assign(T.en,{maker:"Maker"});
-Object.assign(T.ar,{maker:"المُنشئ"});
-Object.assign(T.sw,{maker:"Mtengenezaji"});
-Object.assign(T.fr,{maker:"Maker"});
-Object.assign(T.pt,{maker:"Maker"});
-Object.assign(T.es,{maker:"Maker"});
-/* ===== ZV ENGINE: 10 rule-based strategies + paper-trade lifecycle (same code in Worker and page) ===== */
+Object.assign(T.en,{"maker": "Maker", "mkTitle": "Strategy Maker", "mkIntro": "Rule-based strategies run on their own on live candles. Each one sets its entry, stop loss and TP1, TP2 and TP3, draws its idea on the chart, and is tracked trade by trade. Paper trades only, no real money.", "mkNotice": "A win means TP1 was reached before the stop. If one candle touches both the stop and a target, it counts as a stop. History test = the same rules run on recent candles. Live = trades since the Maker started. Small numbers prove nothing: wait for 30 or more filled trades. Prices come from public exchange feeds and can differ slightly from your broker; gold uses the PAXG gold token. This is education, not financial advice.", "mkHist": "History test", "mkLiveLbl": "Live", "mkWins": "wins", "mkLosses": "losses", "mkNf": "not filled", "mkStIn": "IN TRADE", "mkStWait": "WAITING FOR ENTRY", "mkStScan": "SCANNING", "mkLoading": "Loading...", "mkNoCandles": "Live candles are not available right now. Try again in a minute.", "mkNoServer": "Could not reach the server. Try again.", "mkHistNote": "History test uses the last {n} candles.", "mkSince": "Live trades counted since {d}.", "mkStarting": "starting...", "mkWhy": "Why this trade", "mkScore": "Setup score", "mkScoreNote": "The setup score counts how many rules were met. It is not a chance of winning.", "mkInval": "Invalidation", "mkInvBuy": "A candle closing below {p} cancels the idea.", "mkInvSell": "A candle closing above {p} cancels the idea.", "mkTracked": "Tracked automatically as a paper trade.", "mkNoSetup": "No active setup for this strategy right now. Tap another strategy.", "mkWaiting": "waiting", "mkStopLbl": "Stop", "ck_sweep": "Price swept an obvious high or low (liquidity taken)", "ck_choch": "Structure shifted the other way (CHoCH)", "ck_zone": "A clear zone was marked (order block)", "ck_fill": "Price returned to the entry and the trade started", "ck_level": "A clear swing high or low was found", "ck_closeback": "The candle closed back inside the level", "ck_bos": "Structure broke in the trade direction (BOS)", "ck_discount": "Entry is on the good side of the recent range (cheap for buys, expensive for sells)", "ck_displacement": "A strong, fast candle moved away", "ck_gap": "That move left an unfilled gap (FVG)", "ck_obcandle": "The last opposite candle before the move was found", "ck_drop": "A strong move followed it", "ck_fail": "Price later closed through that zone (the zone failed)", "ck_base": "A small pause (base) formed before the move", "ck_impulse": "A strong move left the base", "ck_fresh": "The zone has not been touched since", "ck_trend": "The 50 average slopes clearly with the trend", "ck_pullback": "Entry waits at the average for the pullback", "ck_breakout": "A candle closed beyond the level", "ck_range": "Price is moving sideways in a range", "ck_flat": "The 50 average is flat", "ck_edge": "Entry is near the edge of the range", "mkFounder": "FOUNDER"});
+Object.assign(T.ar,{"maker": "المُنشئ", "mkTitle": "مُنشئ الاستراتيجيات", "mkIntro": "تعمل استراتيجيات قائمة على قواعد ثابتة تلقائياً على شموع مباشرة. كل واحدة تحدد الدخول ووقف الخسارة والأهداف TP1 وTP2 وTP3، وترسم فكرتها على الرسم البياني، وتُتابَع صفقة بصفقة. صفقات ورقية فقط، دون مال حقيقي.", "mkNotice": "الفوز يعني بلوغ TP1 قبل وقف الخسارة. إذا لمست شمعة واحدة وقف الخسارة والهدف معاً فتُحسب وقف خسارة. اختبار التاريخ = تشغيل القواعد نفسها على شموع حديثة. المباشر = الصفقات منذ بدء المُنشئ. الأرقام الصغيرة لا تثبت شيئاً: انتظر 30 صفقة منفذة أو أكثر. الأسعار من مصادر بورصات عامة وقد تختلف قليلاً عن وسيطك؛ الذهب يستخدم رمز PAXG. هذا للتعليم وليس نصيحة مالية.", "mkHist": "اختبار التاريخ", "mkLiveLbl": "مباشر", "mkWins": "رابحة", "mkLosses": "خاسرة", "mkNf": "لم تُنفذ", "mkStIn": "في صفقة", "mkStWait": "بانتظار الدخول", "mkStScan": "يبحث", "mkLoading": "جارٍ التحميل...", "mkNoCandles": "الشموع المباشرة غير متاحة الآن. حاول بعد دقيقة.", "mkNoServer": "تعذر الوصول إلى الخادم. حاول مجدداً.", "mkHistNote": "يستخدم اختبار التاريخ آخر {n} شمعة.", "mkSince": "تُحسب الصفقات المباشرة منذ {d}.", "mkStarting": "يبدأ...", "mkWhy": "لماذا هذه الصفقة", "mkScore": "درجة الإعداد", "mkScoreNote": "درجة الإعداد تعدّ عدد القواعد المحققة. وهي ليست احتمال الربح.", "mkInval": "الإلغاء", "mkInvBuy": "إغلاق شمعة تحت {p} يلغي الفكرة.", "mkInvSell": "إغلاق شمعة فوق {p} يلغي الفكرة.", "mkTracked": "يُتابَع تلقائياً كصفقة ورقية.", "mkNoSetup": "لا يوجد إعداد نشط لهذه الاستراتيجية الآن. اختر استراتيجية أخرى.", "mkWaiting": "بانتظار", "mkStopLbl": "وقف", "ck_sweep": "اخترق السعر قمة أو قاعاً واضحاً (جرى أخذ السيولة)", "ck_choch": "تحولت البنية في الاتجاه الآخر (CHoCH)", "ck_zone": "تم تحديد منطقة واضحة (بلوك الأوامر)", "ck_fill": "عاد السعر إلى الدخول وبدأت الصفقة", "ck_level": "تم العثور على قمة أو قاع واضح", "ck_closeback": "أغلقت الشمعة مجدداً داخل المستوى", "ck_bos": "انكسرت البنية في اتجاه الصفقة (BOS)", "ck_discount": "الدخول في الجانب الجيد من النطاق الأخير (رخيص للشراء، غالٍ للبيع)", "ck_displacement": "ابتعدت شمعة قوية وسريعة", "ck_gap": "ترك التحرك فجوة غير مملوءة (FVG)", "ck_obcandle": "تم تحديد آخر شمعة معاكسة قبل الحركة", "ck_drop": "تبعتها حركة قوية", "ck_fail": "أغلق السعر لاحقاً عبر تلك المنطقة (فشلت المنطقة)", "ck_base": "تشكلت وقفة صغيرة (قاعدة) قبل الحركة", "ck_impulse": "غادرت حركة قوية القاعدة", "ck_fresh": "لم تُلمس المنطقة منذ ذلك الحين", "ck_trend": "المتوسط 50 يميل بوضوح مع الاتجاه", "ck_pullback": "الدخول ينتظر عند المتوسط حتى يحدث التراجع", "ck_breakout": "أغلقت شمعة خلف المستوى", "ck_range": "السعر يتحرك أفقياً داخل نطاق", "ck_flat": "المتوسط 50 مسطح", "ck_edge": "الدخول قرب حافة النطاق", "mkFounder": "المؤسس"});
+Object.assign(T.sw,{"maker": "Mtengenezaji", "mkTitle": "Mtengenezaji wa Mikakati", "mkIntro": "Mikakati inayotegemea kanuni hufanya kazi yenyewe kwenye mishumaa ya moja kwa moja. Kila mmoja huweka kuingia, stop loss na TP1, TP2 na TP3, huchora wazo lake kwenye chati, na hufuatiliwa biashara kwa biashara. Biashara za majaribio tu, hakuna pesa halisi.", "mkNotice": "Ushindi unamaanisha TP1 ilifikiwa kabla ya stop. Mshumaa mmoja ukigusa stop na lengo, huhesabiwa kama stop. Jaribio la historia = kanuni hizo hizo kwenye mishumaa ya karibuni. Moja kwa moja = biashara tangu Mtengenezaji aanze. Idadi ndogo haithibitishi kitu: subiri biashara 30 au zaidi zilizojazwa. Bei zinatoka vyanzo vya umma vya soko na zinaweza kutofautiana kidogo na dalali wako; dhahabu hutumia tokeni ya PAXG. Hii ni elimu, si ushauri wa kifedha.", "mkHist": "Jaribio la historia", "mkLiveLbl": "Moja kwa moja", "mkWins": "ushindi", "mkLosses": "hasara", "mkNf": "hazijajazwa", "mkStIn": "KWENYE BIASHARA", "mkStWait": "INASUBIRI KUINGIA", "mkStScan": "INATAFUTA", "mkLoading": "Inapakia...", "mkNoCandles": "Mishumaa ya moja kwa moja haipatikani sasa. Jaribu tena baada ya dakika.", "mkNoServer": "Imeshindwa kufikia seva. Jaribu tena.", "mkHistNote": "Jaribio la historia hutumia mishumaa {n} ya mwisho.", "mkSince": "Biashara za moja kwa moja zinahesabiwa tangu {d}.", "mkStarting": "inaanza...", "mkWhy": "Kwa nini biashara hii", "mkScore": "Alama ya mpangilio", "mkScoreNote": "Alama ya mpangilio huhesabu kanuni ngapi zimetimizwa. Si nafasi ya kushinda.", "mkInval": "Kubatilisha", "mkInvBuy": "Mshumaa ukifunga chini ya {p} unabatilisha wazo.", "mkInvSell": "Mshumaa ukifunga juu ya {p} unabatilisha wazo.", "mkTracked": "Inafuatiliwa kiotomatiki kama biashara ya majaribio.", "mkNoSetup": "Hakuna mpangilio unaoendelea kwa mkakati huu sasa. Bonyeza mkakati mwingine.", "mkWaiting": "inasubiri", "mkStopLbl": "Stop", "ck_sweep": "Bei ilivuka kilele au chini dhahiri (liquidity ilichukuliwa)", "ck_choch": "Muundo ulibadilika upande mwingine (CHoCH)", "ck_zone": "Eneo wazi liliwekwa alama (order block)", "ck_fill": "Bei ilirudi kwenye kuingia na biashara ikaanza", "ck_level": "Kilele au chini dhahiri kilipatikana", "ck_closeback": "Mshumaa ulifunga tena ndani ya kiwango", "ck_bos": "Muundo ulivunjika upande wa biashara (BOS)", "ck_discount": "Kuingia kuko upande mzuri wa wigo wa karibuni (nafuu kwa kununua, ghali kwa kuuza)", "ck_displacement": "Mshumaa mkali na wa haraka uliondoka", "ck_gap": "Mwendo huo uliacha pengo lisilojazwa (FVG)", "ck_obcandle": "Mshumaa wa mwisho kinyume kabla ya mwendo ulipatikana", "ck_drop": "Mwendo mkali ulifuata", "ck_fail": "Bei baadaye ilifunga kupitia eneo hilo (eneo lilishindwa)", "ck_base": "Kusimama kidogo (msingi) kuliundwa kabla ya mwendo", "ck_impulse": "Mwendo mkali uliondoka kwenye msingi", "ck_fresh": "Eneo halijaguswa tangu hapo", "ck_trend": "Wastani wa 50 unaelekea wazi pamoja na mwenendo", "ck_pullback": "Kuingia kunasubiri kwenye wastani kwa ajili ya kurudi nyuma", "ck_breakout": "Mshumaa ulifunga nje ya kiwango", "ck_range": "Bei inasonga kando kwa kando ndani ya wigo", "ck_flat": "Wastani wa 50 uko tambarare", "ck_edge": "Kuingia kuko karibu na ukingo wa wigo", "mkFounder": "MWANZILISHI"});
+Object.assign(T.fr,{"maker": "Maker", "mkTitle": "Générateur de stratégies", "mkIntro": "Des stratégies à règles fixes tournent seules sur des bougies en direct. Chacune fixe son entrée, son stop loss et TP1, TP2, TP3, dessine son idée sur le graphique et est suivie trade par trade. Trades papier uniquement, aucun argent réel.", "mkNotice": "Un gain signifie que TP1 a été atteint avant le stop. Si une bougie touche à la fois le stop et un objectif, cela compte comme un stop. Test historique = les mêmes règles sur des bougies récentes. Direct = trades depuis le démarrage du générateur. Peu de trades ne prouvent rien : attendez 30 trades exécutés ou plus. Les prix viennent de flux publics de plateformes et peuvent différer légèrement de votre courtier ; l'or utilise le jeton PAXG. Contenu éducatif, pas un conseil financier.", "mkHist": "Test historique", "mkLiveLbl": "Direct", "mkWins": "gains", "mkLosses": "pertes", "mkNf": "non exécutés", "mkStIn": "EN TRADE", "mkStWait": "ATTENTE D'ENTRÉE", "mkStScan": "RECHERCHE", "mkLoading": "Chargement...", "mkNoCandles": "Les bougies en direct sont indisponibles. Réessayez dans une minute.", "mkNoServer": "Serveur injoignable. Réessayez.", "mkHistNote": "Le test historique utilise les {n} dernières bougies.", "mkSince": "Trades en direct comptés depuis le {d}.", "mkStarting": "démarrage...", "mkWhy": "Pourquoi ce trade", "mkScore": "Score du setup", "mkScoreNote": "Le score compte combien de règles sont remplies. Ce n'est pas une probabilité de gain.", "mkInval": "Invalidation", "mkInvBuy": "Une bougie clôturant sous {p} annule l'idée.", "mkInvSell": "Une bougie clôturant au-dessus de {p} annule l'idée.", "mkTracked": "Suivi automatiquement comme trade papier.", "mkNoSetup": "Aucun setup actif pour cette stratégie. Touchez une autre stratégie.", "mkWaiting": "en attente", "mkStopLbl": "Stop", "ck_sweep": "Le prix a balayé un haut ou un bas évident (liquidité prise)", "ck_choch": "La structure a changé de sens (CHoCH)", "ck_zone": "Une zone claire a été marquée (order block)", "ck_fill": "Le prix est revenu à l'entrée et le trade a commencé", "ck_level": "Un haut ou bas de swing clair a été trouvé", "ck_closeback": "La bougie a clôturé de nouveau dans le niveau", "ck_bos": "La structure a cassé dans le sens du trade (BOS)", "ck_discount": "L'entrée est du bon côté de la zone récente (bas pour acheter, haut pour vendre)", "ck_displacement": "Une bougie forte et rapide s'est éloignée", "ck_gap": "Ce mouvement a laissé un vide non comblé (FVG)", "ck_obcandle": "La dernière bougie opposée avant le mouvement a été trouvée", "ck_drop": "Un mouvement fort a suivi", "ck_fail": "Le prix a ensuite clôturé au-delà de cette zone (la zone a échoué)", "ck_base": "Une petite pause (base) s'est formée avant le mouvement", "ck_impulse": "Un mouvement fort a quitté la base", "ck_fresh": "La zone n'a pas été touchée depuis", "ck_trend": "La moyenne 50 penche clairement dans le sens de la tendance", "ck_pullback": "L'entrée attend à la moyenne le retour du prix", "ck_breakout": "Une bougie a clôturé au-delà du niveau", "ck_range": "Le prix évolue en range, à l'horizontale", "ck_flat": "La moyenne 50 est plate", "ck_edge": "L'entrée est près du bord du range", "mkFounder": "FONDATEUR"});
+Object.assign(T.pt,{"maker": "Maker", "mkTitle": "Criador de Estratégias", "mkIntro": "Estratégias com regras fixas rodam sozinhas em velas ao vivo. Cada uma define entrada, stop loss e TP1, TP2 e TP3, desenha a ideia no gráfico e é acompanhada operação a operação. Apenas operações simuladas, sem dinheiro real.", "mkNotice": "Ganho significa que o TP1 foi atingido antes do stop. Se uma vela toca o stop e um alvo, conta como stop. Teste histórico = as mesmas regras em velas recentes. Ao vivo = operações desde o início do Criador. Poucos números não provam nada: espere 30 ou mais operações executadas. Os preços vêm de feeds públicos de corretoras e podem diferir um pouco da sua corretora; o ouro usa o token PAXG. Isto é educação, não aconselhamento financeiro.", "mkHist": "Teste histórico", "mkLiveLbl": "Ao vivo", "mkWins": "ganhos", "mkLosses": "perdas", "mkNf": "não executadas", "mkStIn": "EM OPERAÇÃO", "mkStWait": "AGUARDANDO ENTRADA", "mkStScan": "PROCURANDO", "mkLoading": "Carregando...", "mkNoCandles": "As velas ao vivo não estão disponíveis agora. Tente novamente em um minuto.", "mkNoServer": "Não foi possível acessar o servidor. Tente novamente.", "mkHistNote": "O teste histórico usa as últimas {n} velas.", "mkSince": "Operações ao vivo contadas desde {d}.", "mkStarting": "iniciando...", "mkWhy": "Por que esta operação", "mkScore": "Pontuação do setup", "mkScoreNote": "A pontuação conta quantas regras foram cumpridas. Não é chance de ganhar.", "mkInval": "Invalidação", "mkInvBuy": "Uma vela fechando abaixo de {p} cancela a ideia.", "mkInvSell": "Uma vela fechando acima de {p} cancela a ideia.", "mkTracked": "Acompanhado automaticamente como operação simulada.", "mkNoSetup": "Nenhum setup ativo para esta estratégia agora. Toque em outra estratégia.", "mkWaiting": "aguardando", "mkStopLbl": "Stop", "ck_sweep": "O preço varreu um topo ou fundo óbvio (liquidez captada)", "ck_choch": "A estrutura mudou de direção (CHoCH)", "ck_zone": "Uma zona clara foi marcada (order block)", "ck_fill": "O preço voltou à entrada e a operação começou", "ck_level": "Um topo ou fundo claro foi encontrado", "ck_closeback": "A vela fechou de volta dentro do nível", "ck_bos": "A estrutura rompeu na direção da operação (BOS)", "ck_discount": "A entrada está do lado bom da faixa recente (barato para comprar, caro para vender)", "ck_displacement": "Uma vela forte e rápida se afastou", "ck_gap": "Esse movimento deixou uma lacuna não preenchida (FVG)", "ck_obcandle": "A última vela contrária antes do movimento foi encontrada", "ck_drop": "Um movimento forte se seguiu", "ck_fail": "O preço depois fechou além dessa zona (a zona falhou)", "ck_base": "Uma pequena pausa (base) se formou antes do movimento", "ck_impulse": "Um movimento forte saiu da base", "ck_fresh": "A zona não foi tocada desde então", "ck_trend": "A média 50 inclina claramente a favor da tendência", "ck_pullback": "A entrada espera na média pelo recuo", "ck_breakout": "Uma vela fechou além do nível", "ck_range": "O preço se move de lado numa faixa", "ck_flat": "A média 50 está plana", "ck_edge": "A entrada está perto da borda da faixa", "mkFounder": "FUNDADOR"});
+Object.assign(T.es,{"maker": "Maker", "mkTitle": "Creador de Estrategias", "mkIntro": "Estrategias con reglas fijas funcionan solas con velas en vivo. Cada una fija su entrada, stop loss y TP1, TP2 y TP3, dibuja su idea en el gráfico y se sigue operación por operación. Solo operaciones simuladas, sin dinero real.", "mkNotice": "Ganar significa que se alcanzó TP1 antes del stop. Si una vela toca el stop y un objetivo, cuenta como stop. Prueba histórica = las mismas reglas en velas recientes. En vivo = operaciones desde que arrancó el Creador. Pocos números no prueban nada: espera 30 o más operaciones ejecutadas. Los precios vienen de feeds públicos de exchanges y pueden diferir un poco de tu bróker; el oro usa el token PAXG. Esto es educación, no asesoramiento financiero.", "mkHist": "Prueba histórica", "mkLiveLbl": "En vivo", "mkWins": "ganadas", "mkLosses": "perdidas", "mkNf": "sin ejecutar", "mkStIn": "EN OPERACIÓN", "mkStWait": "ESPERANDO ENTRADA", "mkStScan": "BUSCANDO", "mkLoading": "Cargando...", "mkNoCandles": "Las velas en vivo no están disponibles ahora. Inténtalo en un minuto.", "mkNoServer": "No se pudo contactar el servidor. Inténtalo de nuevo.", "mkHistNote": "La prueba histórica usa las últimas {n} velas.", "mkSince": "Operaciones en vivo contadas desde {d}.", "mkStarting": "iniciando...", "mkWhy": "Por qué esta operación", "mkScore": "Puntuación del setup", "mkScoreNote": "La puntuación cuenta cuántas reglas se cumplen. No es una probabilidad de ganar.", "mkInval": "Invalidación", "mkInvBuy": "Una vela que cierre bajo {p} cancela la idea.", "mkInvSell": "Una vela que cierre sobre {p} cancela la idea.", "mkTracked": "Se sigue automáticamente como operación simulada.", "mkNoSetup": "No hay un setup activo para esta estrategia ahora. Toca otra estrategia.", "mkWaiting": "esperando", "mkStopLbl": "Stop", "ck_sweep": "El precio barrió un máximo o mínimo evidente (liquidez tomada)", "ck_choch": "La estructura cambió de dirección (CHoCH)", "ck_zone": "Se marcó una zona clara (order block)", "ck_fill": "El precio volvió a la entrada y la operación comenzó", "ck_level": "Se encontró un máximo o mínimo claro", "ck_closeback": "La vela cerró de nuevo dentro del nivel", "ck_bos": "La estructura rompió en la dirección de la operación (BOS)", "ck_discount": "La entrada está en el lado bueno del rango reciente (barato para comprar, caro para vender)", "ck_displacement": "Una vela fuerte y rápida se alejó", "ck_gap": "Ese movimiento dejó un hueco sin llenar (FVG)", "ck_obcandle": "Se encontró la última vela contraria antes del movimiento", "ck_drop": "Siguió un movimiento fuerte", "ck_fail": "El precio luego cerró más allá de esa zona (la zona falló)", "ck_base": "Se formó una pequeña pausa (base) antes del movimiento", "ck_impulse": "Un movimiento fuerte salió de la base", "ck_fresh": "La zona no ha sido tocada desde entonces", "ck_trend": "La media 50 se inclina claramente con la tendencia", "ck_pullback": "La entrada espera en la media el retroceso", "ck_breakout": "Una vela cerró más allá del nivel", "ck_range": "El precio se mueve de lado en un rango", "ck_flat": "La media 50 está plana", "ck_edge": "La entrada está cerca del borde del rango", "mkFounder": "FUNDADOR"});
+/* ===== ZV ENGINE: 9 rule-based strategies + paper-trade lifecycle (same code in Worker and page) ===== */
 const ZV_STRATS = [
   { id: "sweep", name: "Sweep and Retest", grp: "SMC" },
   { id: "turtle", name: "Turtle Soup", grp: "SMC" },
   { id: "ob", name: "Order Block Retest", grp: "SMC" },
   { id: "fvg", name: "Fair Value Gap Fill", grp: "SMC" },
-  { id: "pd", name: "Premium and Discount", grp: "SMC" },
   { id: "breaker", name: "Breaker Block", grp: "SMC" },
   { id: "sd", name: "Supply and Demand", grp: "Zones" },
   { id: "trend", name: "Trend Pullback", grp: "Classic" },
@@ -1310,17 +1315,27 @@ function zvPivot(x, i, type, minAge, maxAge) {
   return -1;
 }
 
-function zvFinish(x, i, entry, stop) {
+function zvR(v) { return +(+v).toPrecision(8); }
+function zvFinish(x, i, entry, stop, extra) {
   const a = x.atr[i], c = x.cs[i].c;
   if (!(a > 0) || !(entry < c) || !(stop < entry)) return null;
   const risk = entry - stop;
   if (!(risk > 0.25 * a && risk < 4 * a)) return null;
-  return { entry, stop, risk };
+  return { entry, stop, risk, marks: (extra && extra.marks) || [], checks: (extra && extra.checks) || [] };
 }
-
-/* ---- the ten strategies (BUY side) ---- */
+/* a mark is {k:"line"|"zone"|"dot", t,t1,t2, p,p1,p2, lab, col}; times, not indexes, so any chart can draw it */
+function zvOutMarks(marks, sell) {
+  return marks.map(m => {
+    const o = Object.assign({}, m);
+    if (Array.isArray(o.lab)) o.lab = o.lab[sell ? 1 : 0];
+    if (sell) { if (o.p != null) o.p = -o.p; if (o.p1 != null) { o.p1 = -o.p1; o.p2 = -o.p2; } }
+    ["p", "p1", "p2"].forEach(k => { if (o[k] != null) o[k] = zvR(o[k]); });
+    return o;
+  });
+}
+/* ---- the nine strategies (BUY side). checks: key, points, ok. Points of each strategy add up to 100. ---- */
 const ZV_RULES = {
-  /* 1. liquidity sweep of a swing low, then a close above the leg high (CHoCH), then limit at the zone */
+  /* 1. sweep of a swing low, close above the leg high (CHoCH), limit at the order block */
   sweep(x, i) {
     const cs = x.cs;
     for (let s = i - 1; s >= i - 14 && s > ZV_WARM - 20; s--) {
@@ -1328,27 +1343,37 @@ const ZV_RULES = {
       if (j < 0) continue;
       const PL = cs[j].l;
       if (!(cs[s].l < PL && cs[s].c > PL)) continue;
-      let H = -Infinity; for (let m = j; m <= s; m++) H = Math.max(H, cs[m].h);
+      let H = -Infinity, hi = j; for (let m = j; m <= s; m++) if (cs[m].h > H) { H = cs[m].h; hi = m; }
       let k = -1; for (let m = s + 1; m <= i; m++) if (cs[m].c > H) { k = m; break; }
       if (k < 0 || i - k > 12) continue;
       let ob = s; for (let m = k - 1; m >= s; m--) if (cs[m].c < cs[m].o) { ob = m; break; }
       const entry = (cs[ob].h + cs[ob].l) / 2;
       let low = Infinity; for (let m = s; m <= k; m++) low = Math.min(low, cs[m].l);
       for (let m = k + 1; m <= i; m++) if (cs[m].l <= entry) return null;
-      return zvFinish(x, i, entry, low - 0.1 * x.atr[i]);
+      return zvFinish(x, i, entry, low - 0.1 * x.atr[i], {
+        marks: [
+          { k: "line", t1: cs[j].t, t2: cs[s].t, p: PL, lab: ["EQL", "EQH"] },
+          { k: "dot", t: cs[s].t, p: cs[s].l, lab: "Sweep" },
+          { k: "line", t1: cs[hi].t, t2: cs[k].t, p: H, lab: "CHoCH" },
+          { k: "zone", t1: cs[ob].t, t2: cs[i].t, p1: cs[ob].l, p2: cs[ob].h, lab: "Order block" }],
+        checks: [{ k: "sweep", pts: 30, ok: true }, { k: "choch", pts: 30, ok: true }, { k: "zone", pts: 20, ok: true }, { k: "fill", pts: 20, ok: false }]
+      });
     }
     return null;
   },
-  /* 2. turtle soup: obvious low is broken, candle closes back above it */
+  /* 2. turtle soup */
   turtle(x, i) {
     const cs = x.cs, j = zvPivot(x, i, "l", 6, 50);
     if (j < 0) return null;
     const PL = cs[j].l;
     if (!(cs[i].l < PL && cs[i].c > PL)) return null;
     for (let m = j + 1; m < i; m++) if (cs[m].l < PL) return null;
-    return zvFinish(x, i, PL, cs[i].l - 0.1 * x.atr[i]);
+    return zvFinish(x, i, PL, cs[i].l - 0.1 * x.atr[i], {
+      marks: [{ k: "line", t1: cs[j].t, t2: cs[i].t, p: PL, lab: ["EQL", "EQH"] }, { k: "dot", t: cs[i].t, p: cs[i].l, lab: "Sweep" }],
+      checks: [{ k: "level", pts: 25, ok: true }, { k: "sweep", pts: 25, ok: true }, { k: "closeback", pts: 30, ok: true }, { k: "fill", pts: 20, ok: false }]
+    });
   },
-  /* 3. order block: break of structure up, then back to the last down candle before the move */
+  /* 3. order block after a break of structure; also scores the cheap-half (discount) location */
   ob(x, i) {
     const cs = x.cs;
     const j = zvPivot(x, i, "h", 3, 45);
@@ -1360,9 +1385,14 @@ const ZV_RULES = {
     if (ob < 0) return null;
     const entry = (cs[ob].h + cs[ob].l) / 2;
     for (let m = k + 1; m <= i; m++) if (cs[m].l <= entry) return null;
-    return zvFinish(x, i, entry, cs[ob].l - 0.1 * x.atr[i]);
+    let hi = -Infinity, lo = Infinity;
+    for (let m = Math.max(0, i - 79); m <= i; m++) { hi = Math.max(hi, cs[m].h); lo = Math.min(lo, cs[m].l); }
+    return zvFinish(x, i, entry, cs[ob].l - 0.1 * x.atr[i], {
+      marks: [{ k: "line", t1: cs[j].t, t2: cs[k].t, p: PH, lab: "BOS" }, { k: "zone", t1: cs[ob].t, t2: cs[i].t, p1: cs[ob].l, p2: cs[ob].h, lab: "Order block" }],
+      checks: [{ k: "bos", pts: 35, ok: true }, { k: "zone", pts: 30, ok: true }, { k: "discount", pts: 15, ok: entry < (hi + lo) / 2 }, { k: "fill", pts: 20, ok: false }]
+    });
   },
-  /* 4. fair value gap: fast up candle leaves a gap, buy when price comes back into it */
+  /* 4. fair value gap */
   fvg(x, i) {
     const cs = x.cs;
     for (let j = i - 2; j >= Math.max(1, i - 30); j--) {
@@ -1371,19 +1401,14 @@ const ZV_RULES = {
       const entry = (top + bottom) / 2;
       let touched = false; for (let m = j + 2; m <= i; m++) if (cs[m].l <= entry) { touched = true; break; }
       if (touched) continue;
-      return zvFinish(x, i, entry, cs[j - 1].l - 0.1 * x.atr[i]);
+      return zvFinish(x, i, entry, cs[j - 1].l - 0.1 * x.atr[i], {
+        marks: [{ k: "zone", t1: cs[j - 1].t, t2: cs[i].t, p1: bottom, p2: top, lab: "FVG" }],
+        checks: [{ k: "displacement", pts: 35, ok: true }, { k: "gap", pts: 35, ok: true }, { k: "fill", pts: 30, ok: false }]
+      });
     }
     return null;
   },
-  /* 5. premium and discount: order block entries only in the cheap half of the 80 candle range */
-  pd(x, i) {
-    const r = ZV_RULES.ob(x, i);
-    if (!r) return null;
-    let hi = -Infinity, lo = Infinity;
-    for (let m = Math.max(0, i - 79); m <= i; m++) { hi = Math.max(hi, x.cs[m].h); lo = Math.min(lo, x.cs[m].l); }
-    return r.entry < (hi + lo) / 2 ? r : null;
-  },
-  /* 6. breaker: a down-candle order block that failed (price closed above it), now retested from above */
+  /* 5. breaker block */
   breaker(x, i) {
     const cs = x.cs;
     for (let k = i - 8; k >= Math.max(1, i - 60); k--) {
@@ -1394,11 +1419,14 @@ const ZV_RULES = {
       if (f < 0 || i - f > 25) continue;
       const entry = cs[k].h;
       for (let m = f + 1; m <= i; m++) if (cs[m].l <= entry) return null;
-      return zvFinish(x, i, entry, cs[k].l - 0.1 * x.atr[i]);
+      return zvFinish(x, i, entry, cs[k].l - 0.1 * x.atr[i], {
+        marks: [{ k: "zone", t1: cs[k].t, t2: cs[i].t, p1: cs[k].l, p2: cs[k].h, lab: "Breaker" }, { k: "dot", t: cs[f].t, p: cs[f].c, lab: "Break" }],
+        checks: [{ k: "obcandle", pts: 25, ok: true }, { k: "drop", pts: 25, ok: true }, { k: "fail", pts: 25, ok: true }, { k: "fill", pts: 25, ok: false }]
+      });
     }
     return null;
   },
-  /* 7. demand zone: small base candles, then a strong move up; buy when a fresh zone is revisited */
+  /* 6. demand zone */
   sd(x, i) {
     const cs = x.cs;
     for (let t = i - 1; t >= Math.max(4, i - 40); t--) {
@@ -1408,18 +1436,24 @@ const ZV_RULES = {
       if (!cnt) continue;
       let fresh = true; for (let m = t + 1; m <= i; m++) if (cs[m].l <= top) { fresh = false; break; }
       if (!fresh) continue;
-      return zvFinish(x, i, top, bot - 0.1 * x.atr[i]);
+      return zvFinish(x, i, top, bot - 0.1 * x.atr[i], {
+        marks: [{ k: "zone", t1: cs[b + 1].t, t2: cs[i].t, p1: bot, p2: top, lab: ["Demand", "Supply"] }],
+        checks: [{ k: "base", pts: 30, ok: true }, { k: "impulse", pts: 30, ok: true }, { k: "fresh", pts: 25, ok: true }, { k: "fill", pts: 15, ok: false }]
+      });
     }
     return null;
   },
-  /* 8. trend pullback: rising 50 average, buy limit at the average */
+  /* 7. trend pullback */
   trend(x, i) {
     if (i < 12) return null;
     const e = x.ema[i], a = x.atr[i];
     if (!(e - x.ema[i - 10] > 0.3 * a) || !(x.cs[i].c > e + 0.5 * a)) return null;
-    return zvFinish(x, i, e, e - 1.0 * a);
+    return zvFinish(x, i, e, e - 1.0 * a, {
+      marks: [{ k: "line", t1: x.cs[i - 10].t, t2: x.cs[i].t, p: e, lab: "MA50" }],
+      checks: [{ k: "trend", pts: 40, ok: true }, { k: "pullback", pts: 40, ok: true }, { k: "fill", pts: 20, ok: false }]
+    });
   },
-  /* 9. breakout and retest: close above a swing high, buy limit back at that level */
+  /* 8. breakout and retest */
   brk(x, i) {
     const cs = x.cs, j = zvPivot(x, i, "h", 8, 50);
     if (j < 0) return null;
@@ -1427,9 +1461,12 @@ const ZV_RULES = {
     let b = -1; for (let m = j + 1; m <= i; m++) if (cs[m].c > PH) { b = m; break; }
     if (b < 0 || i - b > 15 || !(cs[i].c > PH + 0.3 * x.atr[i])) return null;
     for (let m = b + 1; m <= i; m++) if (cs[m].l <= PH || cs[m].c < PH) return null;
-    return zvFinish(x, i, PH, PH - 0.9 * x.atr[i]);
+    return zvFinish(x, i, PH, PH - 0.9 * x.atr[i], {
+      marks: [{ k: "line", t1: cs[j].t, t2: cs[i].t, p: PH, lab: ["Resistance", "Support"] }, { k: "dot", t: cs[b].t, p: cs[b].c, lab: "Break" }],
+      checks: [{ k: "level", pts: 30, ok: true }, { k: "breakout", pts: 40, ok: true }, { k: "fresh", pts: 10, ok: true }, { k: "fill", pts: 20, ok: false }]
+    });
   },
-  /* 10. range fade: flat market, buy limit near the bottom of the range */
+  /* 9. range fade */
   range(x, i) {
     if (i < 41) return null;
     const cs = x.cs, a = x.atr[i];
@@ -1437,23 +1474,28 @@ const ZV_RULES = {
     for (let m = i - 39; m <= i; m++) { hi = Math.max(hi, cs[m].h); lo = Math.min(lo, cs[m].l); }
     const w = hi - lo;
     if (!(w < 4.5 * a) || !(Math.abs(x.ema[i] - x.ema[i - 20]) < a)) return null;
-    return zvFinish(x, i, lo + 0.15 * w, lo - 0.3 * a);
+    return zvFinish(x, i, lo + 0.15 * w, lo - 0.3 * a, {
+      marks: [{ k: "zone", t1: cs[i - 39].t, t2: cs[i].t, p1: lo, p2: hi, lab: "Range" }],
+      checks: [{ k: "range", pts: 40, ok: true }, { k: "flat", pts: 30, ok: true }, { k: "edge", pts: 10, ok: true }, { k: "fill", pts: 20, ok: false }]
+    });
   }
 };
 
-/* run one strategy on both sides; returns {dir,entry,stop,tp1,tp2,tp3} or null */
+/* run one strategy on both sides; returns the setup with its drawing marks and checklist, or null */
 function zvDetect(id, x, xm, i) {
   if (i < ZV_WARM) return null;
   const f = ZV_RULES[id];
+  if (!f) return null;
   const b = f(x, i), s = f(xm, i);
   const cands = [];
-  if (b) cands.push({ dir: "BUY", entry: b.entry, stop: b.stop });
-  if (s) cands.push({ dir: "SELL", entry: -s.entry, stop: -s.stop });
+  if (b) cands.push({ dir: "BUY", entry: b.entry, stop: b.stop, marks: zvOutMarks(b.marks, false), checks: b.checks });
+  if (s) cands.push({ dir: "SELL", entry: -s.entry, stop: -s.stop, marks: zvOutMarks(s.marks, true), checks: s.checks });
   if (!cands.length) return null;
   const c = x.cs[i].c;
   cands.sort((p, q) => Math.abs(c - p.entry) - Math.abs(c - q.entry));
   const r = cands[0], sg = r.dir === "BUY" ? 1 : -1, risk = Math.abs(r.entry - r.stop);
-  return { dir: r.dir, entry: r.entry, stop: r.stop, tp1: r.entry + sg * risk, tp2: r.entry + sg * 2 * risk, tp3: r.entry + sg * 3 * risk };
+  const score = r.checks.reduce((n, k) => n + (k.ok ? k.pts : 0), 0);
+  return { dir: r.dir, entry: zvR(r.entry), stop: zvR(r.stop), tp1: zvR(r.entry + sg * risk), tp2: zvR(r.entry + sg * 2 * risk), tp3: zvR(r.entry + sg * 3 * risk), marks: r.marks, checks: r.checks, score };
 }
 
 /* ---- paper trade lifecycle ---- */
@@ -1508,80 +1550,109 @@ function zvStep(st, id, x, xm) {
 /* ===== END ZV ENGINE ===== */
 
 /* ===== Strategy Maker page ===== */
-const MK={sym:"BTC",tf:"M15",sel:0,cand:{},live:null,hist:{},timer:null};
+const MK_SYMS=[["BTC","BTCUSD"],["ETH","ETHUSD"],["SOL","SOLUSD"],["XAU","XAUUSD"],["EURUSD","EURUSD"],["GBPUSD","GBPUSD"],["USDJPY","USDJPY"]],MK_TFS=["M5","M15","H1","H4"];
+const MK={sym:"BTC",tf:"M15",sel:0,cand:{},live:{},hist:{},timer:null};
 const mkKey=()=>MK.sym+"|"+MK.tf;
-const mkFmt=v=>v==null?"-":(Math.abs(v)>=1000?v.toLocaleString("en",{maximumFractionDigits:2,minimumFractionDigits:2}):v.toFixed(2));
-function mkRec(s){return s?'<span class="g">'+s.w+' wins</span> · <span class="r">'+s.l+' losses</span> · '+s.nf+' not filled'+(s.w?' · <i>TP2 '+s.t2+' · TP3 '+s.t3+'</i>':''):'-'}
-function mkDraw(cs,tr){
- const svg=$("#mkChart"),W=360,H=300,L=6,R=58,T=10,B=22,n=Math.min(90,cs.length),v=cs.slice(-n),extra=26,slot=(W-L-R)/(n+extra);
+const mkFmt=v=>{if(v==null)return"-";const a=Math.abs(v);return a>=1000?v.toLocaleString("en",{maximumFractionDigits:2,minimumFractionDigits:2}):a>=100?v.toFixed(2):v.toFixed(5)};
+const mkName=()=>(MK_SYMS.find(s=>s[0]===MK.sym)||[0,MK.sym])[1];
+function mkRec(s){return s?'<span class="g">'+s.w+" "+tr("mkWins")+'</span> · <span class="r">'+s.l+" "+tr("mkLosses")+"</span> · "+s.nf+" "+tr("mkNf")+(s.w?" · <i>TP2 "+s.t2+" · TP3 "+s.t3+"</i>":""):"-"}
+const MK_COL={"CHoCH":"#d4af37","BOS":"#d4af37","EQL":"#ef6f76","EQH":"#ef6f76","Sweep":"#ef6f76","Resistance":"#8fa3c7","Support":"#8fa3c7","MA50":"#b48cff","Order block":"#d4af37","Breaker":"#d4af37","FVG":"#6aa5ff","Demand":"#2fd08b","Supply":"#ef6f76","Range":"#9b9788","Break":"#d4af37"};
+function mkDraw(cs,tr0){
+ const svg=$("#mkChart"),W=360,H=300,L=6,R=58,T=10,B=22,n=Math.min(90,cs.length),v=cs.slice(-n),extra=22,slot=(W-L-R)/(n+extra),t0=v[0].t;
+ const xi=t=>{if(t<=t0)return 0;for(let i=0;i<v.length;i++)if(v[i].t>=t)return i;return v.length-1},X=i=>L+i*slot+slot/2;
+ const marks=(tr0&&tr0.marks)||[];
  let hi=-Infinity,lo=Infinity;v.forEach(c=>{hi=Math.max(hi,c.h);lo=Math.min(lo,c.l)});
- if(tr){[tr.entry,tr.stop,tr.tp3].forEach(p=>{hi=Math.max(hi,p);lo=Math.min(lo,p)})}
- const pad=(hi-lo)*.06;hi+=pad;lo-=pad;const y=p=>T+(hi-p)/(hi-lo)*(H-T-B),dec=hi>2000?2:hi>100?2:4;
+ if(tr0){[tr0.entry,tr0.stop,tr0.tp3].forEach(p=>{hi=Math.max(hi,p);lo=Math.min(lo,p)})}
+ marks.forEach(m=>{[m.p,m.p1,m.p2].forEach(p=>{if(p!=null&&p<hi+(hi-lo)*.5&&p>lo-(hi-lo)*.5){hi=Math.max(hi,p);lo=Math.min(lo,p)}})});
+ const pad=(hi-lo)*.06;hi+=pad;lo-=pad;const y=p=>T+(hi-p)/(hi-lo)*(H-T-B),dec=hi>=1000?2:hi>=100?2:5;
  let o="";
- for(let k=0;k<=5;k++){const p=lo+k*(hi-lo)/5;o+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+y(p)+'" y2="'+y(p)+'" stroke="#1c1b17"/><text x="'+(W-R+4)+'" y="'+(y(p)+3)+'" fill="#7d7a6c" font-size="9">'+p.toFixed(dec)+'</text>'}
- for(let k=0;k<5;k++){const idx=Math.floor(k*(n-1)/4),x=L+idx*slot+slot/2,d=new Date(v[idx].t*1000);o+='<text x="'+x+'" y="'+(H-7)+'" fill="#7d7a6c" font-size="9" text-anchor="middle">'+String(d.getHours()).padStart(2,"0")+":"+String(d.getMinutes()).padStart(2,"0")+'</text>'}
- if(tr){const ex=L+(n-4)*slot,ew=W-R-ex,sell=tr.dir==="SELL";
-  o+='<rect x="'+ex+'" y="'+Math.min(y(tr.entry),y(tr.stop))+'" width="'+ew+'" height="'+Math.abs(y(tr.entry)-y(tr.stop))+'" fill="#ef6f76" fill-opacity=".25"/>';
-  o+='<rect x="'+ex+'" y="'+Math.min(y(tr.entry),y(tr.tp3))+'" width="'+ew+'" height="'+Math.abs(y(tr.entry)-y(tr.tp3))+'" fill="#4a8cff" fill-opacity=".2"/>';}
- v.forEach((c,i)=>{const x=L+i*slot+slot/2,up=c.c>=c.o,col=up?"#2fd08b":"#ef6f76";o+='<line x1="'+x+'" x2="'+x+'" y1="'+y(c.h)+'" y2="'+y(c.l)+'" stroke="'+col+'"/><rect x="'+(x-slot*.34)+'" y="'+y(Math.max(c.o,c.c))+'" width="'+(slot*.68)+'" height="'+Math.max(1.2,Math.abs(y(c.o)-y(c.c)))+'" fill="'+col+'"/>'});
- const lvl=(p,col,lab,dash)=>'<line x1="'+L+'" x2="'+(W-R)+'" y1="'+y(p)+'" y2="'+y(p)+'" stroke="'+col+'" stroke-width="1.1"'+(dash?' stroke-dasharray="4 3"':'')+'/><rect x="'+(W-R)+'" y="'+(y(p)-7)+'" width="'+(R-2)+'" height="14" fill="'+col+'"/><text x="'+(W-R+3)+'" y="'+(y(p)+3)+'" fill="#0a0a0a" font-size="9" font-weight="700">'+p.toFixed(dec)+'</text>'+(lab?'<text x="'+(L+(n-4)*slot+4)+'" y="'+(y(p)-3)+'" fill="'+col+'" font-size="9">'+lab+'</text>':'');
- if(tr)o+=lvl(tr.stop,"#ef6f76","STOP",1)+lvl(tr.entry,"#d4af37","ENTRY",1)+lvl(tr.tp1,"#6aa5ff","TP1",1)+lvl(tr.tp2,"#6aa5ff","TP2",1)+lvl(tr.tp3,"#6aa5ff","TP3",1);
+ for(let k=0;k<=5;k++){const p=lo+k*(hi-lo)/5;o+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+y(p)+'" y2="'+y(p)+'" stroke="#1c1b17"/><text x="'+(W-R+4)+'" y="'+(y(p)+3)+'" fill="#7d7a6c" font-size="9">'+p.toFixed(dec)+"</text>"}
+ for(let k=0;k<5;k++){const idx=Math.floor(k*(n-1)/4),x=X(idx),d=new Date(v[idx].t*1000);o+='<text x="'+x+'" y="'+(H-7)+'" fill="#7d7a6c" font-size="9" text-anchor="middle">'+String(d.getHours()).padStart(2,"0")+":"+String(d.getMinutes()).padStart(2,"0")+"</text>"}
+ marks.filter(m=>m.k==="zone").forEach(m=>{const c=MK_COL[m.lab]||"#9b9788",x1=X(xi(m.t1)),x2=W-R,ya=y(Math.max(m.p1,m.p2)),yb=y(Math.min(m.p1,m.p2));o+='<rect x="'+x1+'" y="'+ya+'" width="'+Math.max(2,x2-x1)+'" height="'+Math.max(2,yb-ya)+'" fill="'+c+'" fill-opacity=".16" stroke="'+c+'" stroke-opacity=".7" stroke-dasharray="3 3"/><text x="'+(x1+3)+'" y="'+(ya+9)+'" fill="'+c+'" font-size="8">'+m.lab+"</text>"});
+ if(tr0){const ex=X(n-4),ew=W-R-ex;
+  o+='<rect x="'+ex+'" y="'+Math.min(y(tr0.entry),y(tr0.stop))+'" width="'+ew+'" height="'+Math.abs(y(tr0.entry)-y(tr0.stop))+'" fill="#ef6f76" fill-opacity=".25"/>';
+  o+='<rect x="'+ex+'" y="'+Math.min(y(tr0.entry),y(tr0.tp3))+'" width="'+ew+'" height="'+Math.abs(y(tr0.entry)-y(tr0.tp3))+'" fill="#2fd08b" fill-opacity=".18"/>'}
+ v.forEach((c,i)=>{const x=X(i),up=c.c>=c.o,col=up?"#2fd08b":"#ef6f76";o+='<line x1="'+x+'" x2="'+x+'" y1="'+y(c.h)+'" y2="'+y(c.l)+'" stroke="'+col+'"/><rect x="'+(x-slot*.34)+'" y="'+y(Math.max(c.o,c.c))+'" width="'+(slot*.68)+'" height="'+Math.max(1.2,Math.abs(y(c.o)-y(c.c)))+'" fill="'+col+'"/>'});
+ marks.filter(m=>m.k==="line").forEach(m=>{const c=MK_COL[m.lab]||"#9b9788",x1=X(xi(m.t1)),x2=X(xi(m.t2));o+='<line x1="'+x1+'" x2="'+Math.max(x2,x1+8)+'" y1="'+y(m.p)+'" y2="'+y(m.p)+'" stroke="'+c+'" stroke-width="1.3"'+(m.lab==="MA50"?"":' stroke-dasharray="4 3"')+'/><text x="'+((x1+Math.max(x2,x1+8))/2)+'" y="'+(y(m.p)-3)+'" fill="'+c+'" font-size="9" font-weight="700" text-anchor="middle">'+m.lab+"</text>"});
+ marks.filter(m=>m.k==="dot").forEach(m=>{const c=MK_COL[m.lab]||"#d4af37",x=X(xi(m.t));o+='<circle cx="'+x+'" cy="'+y(m.p)+'" r="3.5" fill="'+c+'"/><text x="'+x+'" y="'+(y(m.p)+(m.lab==="Sweep"&&tr0&&tr0.dir==="BUY"?13:-6))+'" fill="'+c+'" font-size="8" text-anchor="middle">'+m.lab+"</text>"});
+ const lvl=(p,col,lab,dash)=>'<line x1="'+L+'" x2="'+(W-R)+'" y1="'+y(p)+'" y2="'+y(p)+'" stroke="'+col+'" stroke-width="1.1"'+(dash?' stroke-dasharray="4 3"':"")+'/><rect x="'+(W-R)+'" y="'+(y(p)-7)+'" width="'+(R-2)+'" height="14" fill="'+col+'"/><text x="'+(W-R+3)+'" y="'+(y(p)+3)+'" fill="#0a0a0a" font-size="9" font-weight="700">'+p.toFixed(dec)+"</text>"+(lab?'<text x="'+(X(n-3))+'" y="'+(y(p)-3)+'" fill="'+col+'" font-size="8">'+lab+"</text>":"");
+ if(tr0)o+=lvl(tr0.stop,"#ef6f76","STOP",1)+lvl(tr0.entry,"#d4af37","ENTRY",1)+lvl(tr0.tp1,"#2fd08b","TP1",1)+lvl(tr0.tp2,"#2fd08b","TP2",1)+lvl(tr0.tp3,"#2fd08b","TP3",1);
  o+=lvl(v[v.length-1].c,"#9b9788","",0);
  svg.innerHTML=o;
 }
-function mkRender(){
- const cs=MK.cand[mkKey()],box=$("#mkList");
- if(!cs){return}
+function mkWhy(s,lv){
+ const box=$("#mkWhy");box.textContent="";
+ const w=document.createElement("div");w.className="mk-why";
+ const add=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;e.textContent=txt;w.appendChild(e);return e};
+ add("h3","",tr("mkWhy"));add("div","sn",s.name);
+ const t=lv&&(lv.o||lv.p);
+ if(!t){add("div","muted",tr("mkNoSetup"));box.appendChild(w);return}
+ if(t.checks&&t.checks.length){
+  const filled=!!lv.o;let score=0;t.checks.forEach(c=>{if(c.k==="fill"?filled:c.ok)score+=c.pts});
+  const sc=document.createElement("div");sc.className="mk-score";sc.innerHTML='<span class="muted"></span><div class="bar"><i></i></div><b></b>';
+  sc.querySelector("span").textContent=tr("mkScore");sc.querySelector("i").style.width=score+"%";sc.querySelector("b").textContent=score+" / 100";w.appendChild(sc);
+  t.checks.forEach(c=>{const on=c.k==="fill"?filled:c.ok,r=document.createElement("div");r.className="mk-ck";
+   const a=document.createElement("span");a.textContent=tr("ck_"+c.k);const b=document.createElement("span");b.className="p "+(on?"ok":"no");b.textContent=on?"✓ +"+c.pts:"– "+tr("mkWaiting");r.append(a,b);w.appendChild(r)})}
+ const g=document.createElement("div");g.className="mk-lv";g.innerHTML="<div>"+t.dir+"<b>"+mkFmt(t.entry)+"</b></div><div>"+tr("mkStopLbl")+"<b>"+mkFmt(t.stop)+"</b></div><div>TP1<b>"+mkFmt(t.tp1)+"</b></div><div>TP3<b>"+mkFmt(t.tp3)+"</b></div>";w.appendChild(g);
+ add("div","mk-inv",tr("mkInval")+": "+tr(t.dir==="BUY"?"mkInvBuy":"mkInvSell").replace("{p}",mkFmt(t.stop)));
+ add("div","mk-small",tr("mkTracked")+" "+tr("mkScoreNote"));
+ box.appendChild(w);
+}
+function mkRenderIn(){
+ const cs=MK.cand[mkKey()],box=$("#mkList"),msg=$("#mkMsg");
+ if(!cs)return;
+ const live=MK.live[mkKey()];
  const x=zvCtx(cs),xm=zvCtx(zvMirror(cs));
  const hk=mkKey()+"|"+cs[cs.length-1].t;
  if(!MK.hist[hk]){MK.hist={};MK.hist[hk]={};ZV_STRATS.forEach(s=>{const st=zvNewState();zvStep(st,s.id,x,xm);MK.hist[hk][s.id]=st.s})}
- const H=MK.hist[hk];
+ const H=MK.hist[hk],lvOf=id=>live&&live.series?live.series[mkKey()+"|"+id]:null;
+ if(MK.sel>=ZV_STRATS.length)MK.sel=0;
  box.textContent="";
- let active=null;
  ZV_STRATS.forEach((s,i)=>{
-  const lv=MK.live&&MK.live.series?MK.live.series[mkKey()+"|"+s.id]:null,tr=lv&&(lv.o||lv.p);
+  const lv=lvOf(s.id),tr1=lv&&(lv.o||lv.p);
   const card=document.createElement("div");card.className="mk-card"+(i===MK.sel?" sel":"");
-  const state=lv&&lv.o?["in","IN TRADE"]:lv&&lv.p?["wait","WAITING FOR ENTRY"]:["idle","SCANNING"];
-  const num=(MK.sym==="BTC"?"BTC":"Gold")+" "+MK.tf;
-  card.innerHTML='<div class="mk-top"><div><span class="mk-nm"></span><span class="mk-grp"></span></div><span class="mk-st '+state[0]+'">'+state[1]+'</span></div>';
-  card.querySelector(".mk-nm").textContent=s.name;card.querySelector(".mk-grp").textContent=s.grp;
-  if(tr){const g=document.createElement("div");g.className="mk-lv";g.innerHTML='<div>'+tr.dir+'<b>'+mkFmt(tr.entry)+'</b></div><div>Stop<b>'+mkFmt(tr.stop)+'</b></div><div>TP1<b>'+mkFmt(tr.tp1)+'</b></div><div>TP3<b>'+mkFmt(tr.tp3)+'</b></div>';card.appendChild(g)}
+  const state=lv&&lv.o?["in",tr("mkStIn")]:lv&&lv.p?["wait",tr("mkStWait")]:["idle",tr("mkStScan")];
+  card.innerHTML='<div class="mk-top"><div><span class="mk-nm"></span><span class="mk-grp"></span></div><span class="mk-st '+state[0]+'"></span></div>';
+  card.querySelector(".mk-nm").textContent=s.name;card.querySelector(".mk-grp").textContent=s.grp+(s.id==="sweep"?" · ★ "+tr("mkFounder"):"");card.querySelector(".mk-st").textContent=state[1];
+  if(tr1){const g=document.createElement("div");g.className="mk-lv";g.innerHTML="<div>"+tr1.dir+"<b>"+mkFmt(tr1.entry)+"</b></div><div>"+tr("mkStopLbl")+"<b>"+mkFmt(tr1.stop)+"</b></div><div>TP1<b>"+mkFmt(tr1.tp1)+"</b></div><div>TP3<b>"+mkFmt(tr1.tp3)+"</b></div>";card.appendChild(g)}
   const r=document.createElement("div");r.className="mk-rec";
-  r.innerHTML='<i>History test:</i> '+mkRec(H[s.id])+'<br><i>Live:</i> '+(lv?mkRec(lv.s):'starting...');
+  r.innerHTML="<i>"+tr("mkHist")+":</i> "+mkRec(H[s.id])+"<br><i>"+tr("mkLiveLbl")+":</i> "+(lv?mkRec(lv.s):tr("mkStarting"));
   card.appendChild(r);
-  card.addEventListener("click",()=>{MK.sel=i;mkRender()});
+  card.addEventListener("click",()=>{MK.sel=i;mkRenderIn();$(".mk-chart").scrollIntoView({behavior:"smooth",block:"start"})});
   box.appendChild(card);
-  if(i===MK.sel)active=tr||null;
  });
- const s=ZV_STRATS[MK.sel],lv=MK.live&&MK.live.series?MK.live.series[mkKey()+"|"+s.id]:null,tr=lv&&(lv.o||lv.p);
- mkDraw(cs,tr||null);
- $("#mkTitle").textContent=(MK.sym==="BTC"?"BTCUSD":"XAUUSD (PAXG)")+" · "+MK.tf;
+ const s=ZV_STRATS[MK.sel],lv=lvOf(s.id),tr2=lv&&(lv.o||lv.p);
+ mkDraw(cs,tr2||null);mkWhy(s,lv);
+ $("#mkTitle").textContent=mkName()+" · "+MK.tf;
  $("#mkPrice").textContent=mkFmt(cs[cs.length-1].c);
- $("#mkCap").textContent=tr?s.name+": "+tr.dir+" "+(lv.o?"trade is open":"limit order waiting")+". Tap another strategy to see its levels.":s.name+": no active setup right now. Tap a strategy to see its levels.";
- const since=MK.live&&MK.live.since?new Date(MK.live.since).toLocaleDateString():"";
- $("#mkLive").textContent=MK.live?"PAPER · LIVE":"PAPER";
- $("#mkMsg").textContent="History test uses the last "+cs.length+" candles."+(since?" Live trades counted since "+since+".":"");
+ const since=live&&live.since?new Date(live.since).toLocaleDateString():"";
+ $("#mkLive").textContent=live?"PAPER · LIVE":"PAPER";
+ msg.textContent=tr("mkHistNote").replace("{n}",cs.length)+(since?" "+tr("mkSince").replace("{d}",since):"");
 }
-async function mkLoad(){
- const msg=$("#mkMsg");
+async function mkLoadData(){
+ const msg=$("#mkMsg"),k=mkKey(),sym=MK.sym,tf=MK.tf;
  try{
-  const k=mkKey();
-  const [rc,rl]=await Promise.all([fetch(API+"/candles?sym="+MK.sym+"&tf="+MK.tf+"&n=1200"),fetch(API+"/maker")]);
+  const [rc,rl]=await Promise.all([fetch(API+"/candles?sym="+sym+"&tf="+tf+"&n=1200"),fetch(API+"/maker?sym="+sym+"&tf="+tf)]);
   const jc=await rc.json().catch(()=>null),jl=await rl.json().catch(()=>null);
   if(jc&&jc.ok&&jc.candles&&jc.candles.length>100)MK.cand[k]=jc.candles.map(a=>({t:a[0],o:a[1],h:a[2],l:a[3],c:a[4]}));
-  if(jl&&jl.ok)MK.live=jl;
-  if(!MK.cand[k]){msg.textContent="Live candles are not available right now. Try again in a minute."+(adminKey&&jc&&jc.why?" ("+jc.why+")":"");return}
-  mkRender();
- }catch(e){msg.textContent="Could not reach the server. Try again."}
+  if(jl&&jl.ok)MK.live[k]=jl;
+  if(sym!==MK.sym||tf!==MK.tf)return;
+  if(!MK.cand[k]){msg.textContent=tr("mkNoCandles")+(adminKey&&jc&&jc.why?" ("+jc.why+")":"");return}
+  mkRenderIn();
+ }catch(e){console.log("MKERR",e.stack);msg.textContent=tr("mkNoServer")}
 }
-function mkTick(){clearInterval(MK.timer);MK.timer=setInterval(()=>{if(location.hash==="#maker")mkLoad()},60000)}
-$$("#mkSym button").forEach(b=>b.addEventListener("click",()=>{MK.sym=b.dataset.v;$$("#mkSym button").forEach(x=>x.classList.toggle("on",x===b));MK.sel=0;$("#mkMsg").textContent="Loading...";mkLoad()}));
-$$("#mkTf button").forEach(b=>b.addEventListener("click",()=>{MK.tf=b.dataset.v;$$("#mkTf button").forEach(x=>x.classList.toggle("on",x===b));MK.sel=0;$("#mkMsg").textContent="Loading...";mkLoad()}));
-addEventListener("hashchange",()=>{if(location.hash==="#maker")mkLoad()});
-if(location.hash==="#maker")mkLoad();
-mkTick();
+function mkPills(){
+ const sb=$("#mkSym"),tb=$("#mkTf");sb.textContent="";tb.textContent="";
+ MK_SYMS.forEach(s=>{const b=document.createElement("button");b.textContent=s[1];b.className=s[0]===MK.sym?"on":"";b.addEventListener("click",()=>{MK.sym=s[0];MK.sel=0;mkPills();$("#mkMsg").textContent=tr("mkLoading");if(MK.cand[mkKey()])mkRenderIn();mkLoadData()});sb.appendChild(b)});
+ MK_TFS.forEach(t=>{const b=document.createElement("button");b.textContent=t;b.className=t===MK.tf?"on":"";b.addEventListener("click",()=>{MK.tf=t;MK.sel=0;mkPills();$("#mkMsg").textContent=tr("mkLoading");if(MK.cand[mkKey()])mkRenderIn();mkLoadData()});tb.appendChild(b)});
+}
+mkPills();
+window.mkRender=function(){if(MK.cand[mkKey()])mkRenderIn()};
+addEventListener("hashchange",()=>{if(location.hash==="#maker")mkLoadData()});
+if(location.hash==="#maker")mkLoadData();
+clearInterval(MK.timer);MK.timer=setInterval(()=>{if(location.hash==="#maker")mkLoadData()},60000);
 
-window.refreshDynamic=function(){applyPrices();renderSigs();renderNews();renderLessons()};
+window.refreshDynamic=function(){applyPrices();renderSigs();renderNews();renderLessons();if(window.mkRender){mkPills();window.mkRender()}};
 fetch(API+"/config").then(r=>r.json()).then(j=>{if(j&&j.requireCode){codeRequired=true;$("#codeRow").hidden=false}}).catch(()=>{});
 loadPrices();loadSigs();loadNews();
 setInterval(()=>{if(!document.hidden)loadPrices()},60000);
